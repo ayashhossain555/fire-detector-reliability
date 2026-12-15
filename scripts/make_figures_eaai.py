@@ -276,7 +276,7 @@ def fig8(refine, pil):
     h.append(Line2D([], [], color=INK2, linewidth=0.7, linestyle=":")); l.append(f"full adaptation set, all cells ({full:.4f})")
     ax.legend(h, l, frameon=False, fontsize=6, ncol=2, loc="upper center", bbox_to_anchor=(0.5, -0.30), handlelength=2.2)
     kv["b"]["full_calval_regret_mean_all"] = round(full, 4)
-    ax.set_title("b. Regret vs size of the unlabelled adaptation set", loc="left", color=INK)
+    ax.set_title("b. Regret vs unlabelled set size", loc="left", color=INK)
     # ---- (c) QQ of true-detection scores ---------------------------------------------
     ax = fig.add_subplot(gs[1, 1])
     lo, hi = logit(pilot.EPS), logit(1 - pilot.EPS)
@@ -315,9 +315,9 @@ def fig8(refine, pil):
         f"{lab.split(' / ')[0]}: $\\hat\\delta$ = {kv['c'][cell]['M3_beta_mle_shift_delta_logit']:+.2f}; "
         f"{kv['c'][cell]['median_tp_score_source']:.2f} → {kv['c'][cell]['median_tp_score_target']:.2f}"
         for cell, lab, _, _ in QQ_CELLS)
-    ax.text(0.03, 0.97, txt, transform=ax.transAxes, fontsize=6.0, va="top", color=INK2, linespacing=1.3)
-    ax.legend(frameon=False, fontsize=6.5, loc="lower right")
-    ax.set_title("c. Where the true-detection scores go under shift", loc="left", color=INK)
+    ax.text(0.0, -0.45, txt, transform=ax.transAxes, fontsize=6.0, va="top", color=INK2, linespacing=1.3)
+    ax.legend(frameon=False, fontsize=6.0, ncol=2, loc="upper center", bbox_to_anchor=(0.5, -0.30), handletextpad=0.2, columnspacing=0.8)
+    ax.set_title("c. True-detection scores under shift", loc="left", color=INK)
     save(fig, "fig8_labelfree",
          ["label_free_threshold_refine.json: cells.<cell>.methods.{M0_t_src,M1c_kept_rate,ORC_target_calval}.f1; summary.groups.all.*.{f1_mean,regret_mean}",
           "label_free_threshold_pilot.json: cells.<cell>.shift_diagnostics.wasserstein_imgmax (ordering); cells.<cell>.mixture.beta_mle_shift.delta_logit (panel c)",

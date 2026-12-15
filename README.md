@@ -2,10 +2,15 @@
 
 Ayash Hossain Chowdhury (ORCID 0009-0005-1522-7958). Companion repository for
 the paper *Shift-aware operating points for open fire and smoke detectors*
-(2026, manuscript under review; the published version will be linked here and
-in `CITATION.cff`).
+(2026, manuscript not yet published; the published version will be linked here
+and in `CITATION.cff`).
 Detections, checkpoints and training logs are archived on Zenodo:
-[doi:10.5281/zenodo.22776642](https://doi.org/10.5281/zenodo.22776642).
+[doi:10.5281/zenodo.22776641](https://doi.org/10.5281/zenodo.22776641)
+(always resolves to the latest version).
+
+> **Correction, version 1.1.0 (2026-12-15).** The FIgLib camera folds in version 1.0.0 were not
+> camera-disjoint: 205 "cameras" are in fact 106 camera views. The affected results were recomputed
+> and no conclusion changes. Checkpoints and detections are unaffected. See [`CHANGELOG.md`](CHANGELOG.md).
 
 ## Summary
 
@@ -28,14 +33,14 @@ the paper's Data availability statement.
 ## Layout
 
 ```
-scripts/        every analysis script, verbatim (40 .py, 2 .sh, queue.json)
+scripts/        every analysis script, verbatim (45 .py, 3 .sh, queue.json)
 docs/           TRAINING-PROTOCOL.md, TOOLBOX-PATCHES.md, machine-written summaries (*.md)
 artefacts/      machine-written JSON results, per-cell calibration folders,
                 run records, figures, derived COCO ground truth, dataset indices
 splits/         D-Fire image lists (clean test, calibration, de-duplicated and
                 size-matched training lists)
 toolbox_patch/  diff applied to fiveai/detection_calibration (commit bf59c92)
-requirements.txt, CITATION.cff, LICENSE
+requirements.txt, CITATION.cff, CHANGELOG.md, LICENSE
 ```
 
 ## Paper tables and figures -> artefact -> script
@@ -63,6 +68,7 @@ stable reference.
 | Temporal accumulation and conformal | `artefacts/figlib_temporal_conformal.json`, `artefacts/camera_conformal.json`, `artefacts/pyro_camera_overlap.json` | `figlib_temporal_conformal.py`, `camera_conformal.py`, `pyro_camera_overlap.py` |
 | Table 6 FIgLib | `artefacts/figlib_ttd.json`; per-frame scores in `artefacts/figlib_scores/<run>.json`; ground truth `artefacts/coco_gt/figlib_all.json`, `figlib_bb.json` | `figlib_eval.py` |
 | Fig. 8 FIgLib curves (file `fig6_figlib`) | `artefacts/figlib_ttd.json`, `artefacts/coco_gt/figlib_all.json` | `make_figures.py` |
+| Fires shared between FIgLib folds (added in 1.1.0) | `artefacts/figlib_fire_overlap.json` | `figlib_fire_overlap.py` |
 | Seed and scale replicates (text) | `artefacts/scale_seed_summary.json` | `scale_seed_summary.py` |
 | Near-duplicate audit (text) | `artefacts/duplicate_audit.json`, `artefacts/datasets/phash_index.parquet` | `duplicate_audit.py` |
 | Bootstrap resolution check (B = 10,000) | `artefacts/calibration_ci_B10000/`, `artefacts/label_free_holm_B10000.json` | `bootstrap_ci_B10000.py`, `bootstrap_ci_B10000_compare.py`, `label_free_holm_B10000.py` |
@@ -86,7 +92,7 @@ rendered as tables by the scripts that wrote the JSON.
 6. `export_predictions.py` — raw detections at conf 0.001, max_det 300, for every model x split (the 2.9 GB `detections/` folder; see Zenodo below).
 7. `run_matrix.py` (with `run_calibration.py`, `calib_metrics.py`, `selftest_calibration.py`) — one calibration cell per model x split x map.
 8. `bootstrap_ci.py` — image-level bootstrap intervals per cell; `summarise_matrix.py` — `matrix_summary.json/.md`.
-9. `threshold_decomposition.py` -> `decomposition_fractions.py`; `operating_points.py`, `pyro_event_timing.py`, `pyro_negatives.py`; `camera_conformal.py`, `pyro_camera_overlap.py`; `figlib_eval.py`, `figlib_temporal_conformal.py`; `label_free_threshold_pilot.py` -> `label_free_threshold_refine.py` -> `label_free_revision.py` -> `label_free_clean_check.py` -> `label_free_holm_B10000.py`; `scale_seed_summary.py`, `dedup_training_comparison.py`.
+9. `threshold_decomposition.py` -> `decomposition_fractions.py`; `operating_points.py`, `pyro_event_timing.py`, `pyro_negatives.py`; `camera_conformal.py`, `pyro_camera_overlap.py`; `figlib_eval.py`, `figlib_temporal_conformal.py`, `figlib_fire_overlap.py`; `label_free_threshold_pilot.py` -> `label_free_threshold_refine.py` -> `label_free_revision.py` -> `label_free_clean_check.py` -> `label_free_holm_B10000.py`; `scale_seed_summary.py`, `dedup_training_comparison.py`.
 10. `make_figures.py`, `make_figures_eaai.py` — figures into `artefacts/figures_paper/`.
 
 `refresh_analyses.sh` runs steps 8-10 in order; `refresh_daemon.sh` re-ran
@@ -145,14 +151,14 @@ the sources and place them under `data/<name>_yolo/` as described in
 - D-Fire (CC0 1.0): https://github.com/gaia-solutions-on-demand/DFireDataset — official train/test; the calval split and the derived lists are in `splits/`. The mirror used was count-verified against the official README (`artefacts/datasets/d_fire_yolo.json`, key `notes`).
 - Pyro-SDIS (Apache-2.0 / CC-BY): Hugging Face `pyronear/pyro-sdis`; exported with `scripts/parquet_to_yolo.py`; image metadata in `artefacts/datasets/pyro_sdis_image_meta.json`.
 - Roboflow *final-fire-project* v4 (Public Domain): Roboflow Universe `brac-university-uuemy/final-fire-project`, COCO export; converted with `scripts/make_thesis_gt.py`. Thesis lineage: http://hdl.handle.net/10361/20208.
-- HPWREN FIgLib (Fire Ignition images Library): https://www.hpwren.ucsd.edu/FIgLib/ ; fetched with `scripts/fetch_figlib.sh`, indexed with `scripts/figlib_index.py`. FIgLib imagery: High Performance Wireless Research and Education Network (HPWREN), University of California San Diego, https://www.hpwren.ucsd.edu/
+- HPWREN FIgLib (Fire Ignition images Library): https://www.hpwren.ucsd.edu/FIgLib/ ; fetched with `scripts/fetch_figlib.sh` (reads `tar_list.txt`, one archive name per line from the HPWREN listing), indexed with `scripts/figlib_index.py`. FIgLib imagery: High Performance Wireless Research and Education Network (HPWREN), University of California San Diego, https://www.hpwren.ucsd.edu/
 
 ## Detections and checkpoints (Zenodo)
 
 The raw detections and the trained checkpoints exceed what a code repository
 should hold, and are archived on Zenodo together with a copy of this
 repository, at
-[doi:10.5281/zenodo.22776642](https://doi.org/10.5281/zenodo.22776642). The record carries:
+[doi:10.5281/zenodo.22776641](https://doi.org/10.5281/zenodo.22776641). The record carries:
 
 | file | contents | raw | upload |
 |---|---|---|---|

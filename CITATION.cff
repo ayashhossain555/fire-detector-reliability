@@ -7,13 +7,13 @@ authors:
     given-names: Ayash Hossain
     orcid: "https://orcid.org/0009-0005-1522-7958"
     affiliation: "Independent researcher, Dhaka, Bangladesh"
-version: "1.0.0"
-date-released: "2026-09-13"
+version: "1.1.0"
+date-released: "2026-12-15"
 repository-code: "https://github.com/ayashhossain555/fire-detector-reliability"
 identifiers:
   - type: doi
-    value: 10.5281/zenodo.22776642
-    description: "Zenodo archive: detections, trained checkpoints, training logs and a copy of this repository"
+    value: 10.5281/zenodo.22776641
+    description: "Zenodo archive, all versions: detections, trained checkpoints, training logs and a copy of this repository"
 license: MIT
 keywords:
   - fire detection
@@ -31,5 +31,5 @@ preferred-citation:
       given-names: Ayash Hossain
       orcid: "https://orcid.org/0009-0005-1522-7958"
   year: 2026
-  journal: "Manuscript under review"
-  notes: "Manuscript under review; the published version will be linked on release. Data and checkpoints: doi:10.5281/zenodo.22776642."
+  journal: "Unpublished manuscript"
+  notes: "Not yet published; the published version will be linked on release. Data and checkpoints: doi:10.5281/zenodo.22776641."

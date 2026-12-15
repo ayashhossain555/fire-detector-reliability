@@ -75,6 +75,18 @@ def load_bb():
     return bb
 
 
+def camera_view(sequence):
+    """Physical camera view = station + direction, e.g. 20190814_FIRE-pi-s-mobo-c -> pi-s.
+
+    Colour (-c), mono (-m) and older (iqeye) units of one view are the same camera position, so
+    they share an id. FIXED 2026-12-15: the previous rule split on the second underscore and kept
+    the whole sequence name for hyphenated names, so one camera could land in several folds."""
+    m = re.search(r"([a-z0-9]+-(?:[nsew]|tcs[0-9]+))-(?:mobo|iqeye)(?:-[cm])?$", sequence)
+    if m is None:
+        raise ValueError(f"cannot parse camera from {sequence!r}")
+    return m.group(1)
+
+
 def main():
     names = extract_all()
     bb = load_bb()
@@ -85,7 +97,7 @@ def main():
         fr = frames_of(SEQ / name)
         if not fr:
             print("[no-frames]", name); continue
-        cam = name.split("_", 2)[2] if name.count("_") >= 2 else name
+        cam = camera_view(name)
         has_bb = any((name, p.name) in bb for _, _, p in fr)
         index.append({"sequence": name, "camera": cam, "date": name[:8], "n_frames": len(fr),
                       "offset_min": fr[0][1], "offset_max": fr[-1][1],

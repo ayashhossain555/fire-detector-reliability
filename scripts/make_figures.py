@@ -236,7 +236,7 @@ def fig6_figlib():
     ax.set_xscale("log"); ax.set_xlim(0.001, 0.5); ax.set_ylim(0, 0.8)
     ax.set_xlabel("false-alarm rate on pre-plume frames (log)"); ax.set_ylabel("sensitivity on smoke-visible frames")
     ax.grid(True, color=GRID, linewidth=0.6, which="both"); ax.set_axisbelow(True)
-    ax.legend(frameon=False, fontsize=6, loc="upper left"); ax.set_title("a. FIgLib operating curves (520 fires)", loc="left", color=INK)
+    ax.legend(frameon=False, fontsize=6, loc="upper center", bbox_to_anchor=(0.45, -0.22), ncol=2, columnspacing=0.8); ax.set_title("a. FIgLib operating curves (520 sequences)", loc="left", color=INK)
     ax = axes[1]
     runs = sorted(ttd, key=lambda r: -ttd[r]["at_matched_far"]["0.05"]["camera_disjoint"]["sensitivity"])
     y = np.arange(len(runs))

@@ -6,7 +6,7 @@
  "sequences": [
   {
    "sequence": "20160604_FIRE_rm-n-mobo-c",
-   "camera": "rm-n-mobo-c",
+   "camera": "rm-n",
    "date": "20160604",
    "n_frames": 81,
    "offset_min": -2400,
@@ -18,7 +18,7 @@
   },
   {
    "sequence": "20160604_FIRE_smer-tcs3-mobo-c",
-   "camera": "smer-tcs3-mobo-c",
+   "camera": "smer-tcs3",
    "date": "20160604",
    "n_frames": 81,
    "offset_min": -2400,
@@ -30,7 +30,7 @@
   },
   {
    "sequence": "20160619_FIRE_lp-e-iqeye",
-   "camera": "lp-e-iqeye",
+   "camera": "lp-e",
    "date": "20160619",
    "n_frames": 41,
    "offset_min": -2400,
@@ -42,7 +42,7 @@
   },
   {
    "sequence": "20160619_FIRE_om-e-mobo-c",
-   "camera": "om-e-mobo-c",
+   "camera": "om-e",
    "date": "20160619",
    "n_frames": 81,
    "offset_min": -2400,
@@ -54,7 +54,7 @@
   },
   {
    "sequence": "20160619_FIRE_pi-s-mobo-c",
-   "camera": "pi-s-mobo-c",
+   "camera": "pi-s",
    "date": "20160619",
    "n_frames": 81,
    "offset_min": -2400,
@@ -66,7 +66,7 @@
   },
   {
    "sequence": "20160711_FIRE_ml-n-mobo-c",
-   "camera": "ml-n-mobo-c",
+   "camera": "ml-n",
    "date": "20160711",
    "n_frames": 81,
    "offset_min": -2400,
@@ -78,7 +78,7 @@
   },
   {
    "sequence": "20160718_FIRE_lp-n-iqeye",
-   "camera": "lp-n-iqeye",
+   "camera": "lp-n",
    "date": "20160718",
    "n_frames": 41,
    "offset_min": -2400,
@@ -90,7 +90,7 @@
   },
   {
    "sequence": "20160718_FIRE_mg-s-iqeye",
-   "camera": "mg-s-iqeye",
+   "camera": "mg-s",
    "date": "20160718",
    "n_frames": 41,
    "offset_min": -2400,
@@ -102,7 +102,7 @@
   },
   {
    "sequence": "20160718_FIRE_mw-e-mobo-c",
-   "camera": "mw-e-mobo-c",
+   "camera": "mw-e",
    "date": "20160718",
    "n_frames": 81,
    "offset_min": -2400,
@@ -114,7 +114,7 @@
   },
   {
    "sequence": "20160722_FIRE_mg-s-iqeye",
-   "camera": "mg-s-iqeye",
+   "camera": "mg-s",
    "date": "20160722",
    "n_frames": 41,
    "offset_min": -2400,
@@ -126,7 +126,7 @@
   },
   {
    "sequence": "20160722_FIRE_mw-e-mobo-c",
-   "camera": "mw-e-mobo-c",
+   "camera": "mw-e",
    "date": "20160722",
    "n_frames": 81,
    "offset_min": -2400,
@@ -138,7 +138,7 @@
   },
   {
    "sequence": "20161113_FIRE_bl-n-mobo-c",
-   "camera": "bl-n-mobo-c",
+   "camera": "bl-n",
    "date": "20161113",
    "n_frames": 81,
    "offset_min": -2400,
@@ -150,7 +150,7 @@
   },
   {
    "sequence": "20161113_FIRE_bm-n-mobo-c",
-   "camera": "bm-n-mobo-c",
+   "camera": "bm-n",
    "date": "20161113",
    "n_frames": 81,
    "offset_min": -2400,
@@ -162,7 +162,7 @@
   },
   {
    "sequence": "20161113_FIRE_bm-w-mobo-c",
-   "camera": "bm-w-mobo-c",
+   "camera": "bm-w",
    "date": "20161113",
    "n_frames": 81,
    "offset_min": -2400,
@@ -174,7 +174,7 @@
   },
   {
    "sequence": "20170519_FIRE_rm-w-mobo-c",
-   "camera": "rm-w-mobo-c",
+   "camera": "rm-w",
    "date": "20170519",
    "n_frames": 81,
    "offset_min": -2400,
@@ -186,7 +186,7 @@
   },
   {
    "sequence": "20170520_FIRE_lp-s-iqeye",
-   "camera": "lp-s-iqeye",
+   "camera": "lp-s",
    "date": "20170520",
    "n_frames": 81,
    "offset_min": -2400,
@@ -198,7 +198,7 @@
   },
   {
    "sequence": "20170520_FIRE_om-s-mobo-c",
-   "camera": "om-s-mobo-c",
+   "camera": "om-s",
    "date": "20170520",
    "n_frames": 55,
    "offset_min": -840,
@@ -210,7 +210,7 @@
   },
   {
    "sequence": "20170520_FIRE_pi-s-mobo-c",
-   "camera": "pi-s-mobo-c",
+   "camera": "pi-s",
    "date": "20170520",
    "n_frames": 81,
    "offset_min": -2400,
@@ -222,7 +222,7 @@
   },
   {
    "sequence": "20170520_FIRE_pi-w-mobo-c",
-   "camera": "pi-w-mobo-c",
+   "camera": "pi-w",
    "date": "20170520",
    "n_frames": 81,
    "offset_min": -2400,
@@ -234,7 +234,7 @@
   },
   {
    "sequence": "20170609_FIRE_sm-n-mobo-c",
-   "camera": "sm-n-mobo-c",
+   "camera": "sm-n",
    "date": "20170609",
    "n_frames": 81,
    "offset_min": -2400,
@@ -246,7 +246,7 @@
   },
   {
    "sequence": "20170613_FIRE_bh-w-mobo-c",
-   "camera": "bh-w-mobo-c",
+   "camera": "bh-w",
    "date": "20170613",
    "n_frames": 81,
    "offset_min": -2400,
@@ -258,7 +258,7 @@
   },
   {
    "sequence": "20170613_FIRE_hp-n-mobo-c",
-   "camera": "hp-n-mobo-c",
+   "camera": "hp-n",
    "date": "20170613",
    "n_frames": 81,
    "offset_min": -2400,
@@ -270,7 +270,7 @@
   },
   {
    "sequence": "20170625_BBM_bm-n-mobo",
-   "camera": "bm-n-mobo",
+   "camera": "bm-n",
    "date": "20170625",
    "n_frames": 81,
    "offset_min": -2400,
@@ -282,7 +282,7 @@
   },
   {
    "sequence": "20170625_FIRE_mg-s-iqeye",
-   "camera": "mg-s-iqeye",
+   "camera": "mg-s",
    "date": "20170625",
    "n_frames": 81,
    "offset_min": -2400,
@@ -294,7 +294,7 @@
   },
   {
    "sequence": "20170627_FIRE_lp-n-iqeye",
-   "camera": "lp-n-iqeye",
+   "camera": "lp-n",
    "date": "20170627",
    "n_frames": 81,
    "offset_min": -2400,
@@ -306,7 +306,7 @@
   },
   {
    "sequence": "20170627_FIRE_om-e-mobo-c",
-   "camera": "om-e-mobo-c",
+   "camera": "om-e",
    "date": "20170627",
    "n_frames": 81,
    "offset_min": -2400,
@@ -318,7 +318,7 @@
   },
   {
    "sequence": "20170708_Whittier_syp-n-mobo-c",
-   "camera": "syp-n-mobo-c",
+   "camera": "syp-n",
    "date": "20170708",
    "n_frames": 81,
    "offset_min": -2400,
@@ -330,7 +330,7 @@
   },
   {
    "sequence": "20170708_Whittier_syp-n-mobo-m",
-   "camera": "syp-n-mobo-m",
+   "camera": "syp-n",
    "date": "20170708",
    "n_frames": 80,
    "offset_min": -2399,
@@ -342,7 +342,7 @@
   },
   {
    "sequence": "20170711_FIRE_bl-e-mobo-c",
-   "camera": "bl-e-mobo-c",
+   "camera": "bl-e",
    "date": "20170711",
    "n_frames": 81,
    "offset_min": -2400,
@@ -354,7 +354,7 @@
   },
   {
    "sequence": "20170711_FIRE_bl-s-mobo-c",
-   "camera": "bl-s-mobo-c",
+   "camera": "bl-s",
    "date": "20170711",
    "n_frames": 81,
    "offset_min": -2400,
@@ -366,7 +366,7 @@
   },
   {
    "sequence": "20170711_FIRE_bm-s-mobo-c",
-   "camera": "bm-s-mobo-c",
+   "camera": "bm-s",
    "date": "20170711",
    "n_frames": 64,
    "offset_min": -2400,
@@ -378,7 +378,7 @@
   },
   {
    "sequence": "20170711_FIRE_sdsc-e-mobo-c",
-   "camera": "sdsc-e-mobo-c",
+   "camera": "sdsc-e",
    "date": "20170711",
    "n_frames": 81,
    "offset_min": -2400,
@@ -390,7 +390,7 @@
   },
   {
    "sequence": "20170711_FIRE_sm-n-mobo-c",
-   "camera": "sm-n-mobo-c",
+   "camera": "sm-n",
    "date": "20170711",
    "n_frames": 81,
    "offset_min": -2400,
@@ -402,7 +402,7 @@
   },
   {
    "sequence": "20170713_FIRE_smer-tcs8-mobo-c",
-   "camera": "smer-tcs8-mobo-c",
+   "camera": "smer-tcs8",
    "date": "20170713",
    "n_frames": 77,
    "offset_min": -2400,
@@ -414,7 +414,7 @@
   },
   {
    "sequence": "20170722_FIRE_bm-n-mobo-c",
-   "camera": "bm-n-mobo-c",
+   "camera": "bm-n",
    "date": "20170722",
    "n_frames": 81,
    "offset_min": -2400,
@@ -426,7 +426,7 @@
   },
   {
    "sequence": "20170722_FIRE_hp-e-mobo-c",
-   "camera": "hp-e-mobo-c",
+   "camera": "hp-e",
    "date": "20170722",
    "n_frames": 81,
    "offset_min": -2400,
@@ -438,7 +438,7 @@
   },
   {
    "sequence": "20170722_FIRE_mg-n-iqeye",
-   "camera": "mg-n-iqeye",
+   "camera": "mg-n",
    "date": "20170722",
    "n_frames": 81,
    "offset_min": -2400,
@@ -450,7 +450,7 @@
   },
   {
    "sequence": "20170722_FIRE_so-s-mobo-c",
-   "camera": "so-s-mobo-c",
+   "camera": "so-s",
    "date": "20170722",
    "n_frames": 81,
    "offset_min": -2400,
@@ -462,7 +462,7 @@
   },
   {
    "sequence": "20170807_FIRE_bh-n-mobo-c",
-   "camera": "bh-n-mobo-c",
+   "camera": "bh-n",
    "date": "20170807",
    "n_frames": 78,
    "offset_min": -2400,
@@ -474,7 +474,7 @@
   },
   {
    "sequence": "20170821_FIRE_lo-s-mobo-c",
-   "camera": "lo-s-mobo-c",
+   "camera": "lo-s",
    "date": "20170821",
    "n_frames": 81,
    "offset_min": -2400,
@@ -486,7 +486,7 @@
   },
   {
    "sequence": "20170826_FIRE_tp-s-mobo-c",
-   "camera": "tp-s-mobo-c",
+   "camera": "tp-s",
    "date": "20170826",
    "n_frames": 81,
    "offset_min": -2400,
@@ -498,7 +498,7 @@
   },
   {
    "sequence": "20170901_FIRE_om-s-mobo-c",
-   "camera": "om-s-mobo-c",
+   "camera": "om-s",
    "date": "20170901",
    "n_frames": 81,
    "offset_min": -2400,
@@ -510,7 +510,7 @@
   },
   {
    "sequence": "20170927_FIRE_smer-tcs9-mobo-c",
-   "camera": "smer-tcs9-mobo-c",
+   "camera": "smer-tcs9",
    "date": "20170927",
    "n_frames": 81,
    "offset_min": -2400,
@@ -522,7 +522,7 @@
   },
   {
    "sequence": "20171010_FIRE_hp-n-mobo-c",
-   "camera": "hp-n-mobo-c",
+   "camera": "hp-n",
    "date": "20171010",
    "n_frames": 81,
    "offset_min": -2400,
@@ -534,7 +534,7 @@
   },
   {
    "sequence": "20171010_FIRE_hp-w-mobo-c",
-   "camera": "hp-w-mobo-c",
+   "camera": "hp-w",
    "date": "20171010",
    "n_frames": 81,
    "offset_min": -2400,
@@ -546,7 +546,7 @@
   },
   {
    "sequence": "20171010_FIRE_rm-e-mobo-c",
-   "camera": "rm-e-mobo-c",
+   "camera": "rm-e",
    "date": "20171010",
    "n_frames": 81,
    "offset_min": -2400,
@@ -558,7 +558,7 @@
   },
   {
    "sequence": "20171016_FIRE_sdsc-e-mobo-c",
-   "camera": "sdsc-e-mobo-c",
+   "camera": "sdsc-e",
    "date": "20171016",
    "n_frames": 81,
    "offset_min": -2400,
@@ -570,7 +570,7 @@
   },
   {
    "sequence": "20171017_FIRE_smer-tcs3-mobo-c",
-   "camera": "smer-tcs3-mobo-c",
+   "camera": "smer-tcs3",
    "date": "20171017",
    "n_frames": 78,
    "offset_min": -2400,
@@ -582,7 +582,7 @@
   },
   {
    "sequence": "20171021_FIRE_pi-e-mobo-c",
-   "camera": "pi-e-mobo-c",
+   "camera": "pi-e",
    "date": "20171021",
    "n_frames": 81,
    "offset_min": -2400,
@@ -594,7 +594,7 @@
   },
   {
    "sequence": "20171026_FIRE_rm-n-mobo-c",
-   "camera": "rm-n-mobo-c",
+   "camera": "rm-n",
    "date": "20171026",
    "n_frames": 81,
    "offset_min": -2400,
@@ -606,7 +606,7 @@
   },
   {
    "sequence": "20171026_FIRE_smer-tcs8-mobo-c",
-   "camera": "smer-tcs8-mobo-c",
+   "camera": "smer-tcs8",
    "date": "20171026",
    "n_frames": 81,
    "offset_min": -2400,
@@ -618,7 +618,7 @@
   },
   {
    "sequence": "20171207_FIRE_bh-n-mobo-c",
-   "camera": "bh-n-mobo-c",
+   "camera": "bh-n",
    "date": "20171207",
    "n_frames": 81,
    "offset_min": -2400,
@@ -630,7 +630,7 @@
   },
   {
    "sequence": "20171207_FIRE_bh-w-mobo-c",
-   "camera": "bh-w-mobo-c",
+   "camera": "bh-w",
    "date": "20171207",
    "n_frames": 77,
    "offset_min": -2400,
@@ -642,7 +642,7 @@
   },
   {
    "sequence": "20171207_FIRE_smer-tcs8-mobo-c",
-   "camera": "smer-tcs8-mobo-c",
+   "camera": "smer-tcs8",
    "date": "20171207",
    "n_frames": 81,
    "offset_min": -2400,
@@ -654,7 +654,7 @@
   },
   {
    "sequence": "20171207_Lilac_rm-s-mobo",
-   "camera": "rm-s-mobo",
+   "camera": "rm-s",
    "date": "20171207",
    "n_frames": 81,
    "offset_min": -2400,
@@ -666,7 +666,7 @@
   },
   {
    "sequence": "20180504_FIRE_bh-n-mobo-c",
-   "camera": "bh-n-mobo-c",
+   "camera": "bh-n",
    "date": "20180504",
    "n_frames": 81,
    "offset_min": -2400,
@@ -678,7 +678,7 @@
   },
   {
    "sequence": "20180504_FIRE_rm-n-mobo-c",
-   "camera": "rm-n-mobo-c",
+   "camera": "rm-n",
    "date": "20180504",
    "n_frames": 81,
    "offset_min": -2400,
@@ -690,7 +690,7 @@
   },
   {
    "sequence": "20180504_FIRE_smer-tcs10-mobo-c",
-   "camera": "smer-tcs10-mobo-c",
+   "camera": "smer-tcs10",
    "date": "20180504",
    "n_frames": 81,
    "offset_min": -2400,
@@ -702,7 +702,7 @@
   },
   {
    "sequence": "20180504_FIRE_smer-tcs8-mobo-c",
-   "camera": "smer-tcs8-mobo-c",
+   "camera": "smer-tcs8",
    "date": "20180504",
    "n_frames": 81,
    "offset_min": -2400,
@@ -714,7 +714,7 @@
   },
   {
    "sequence": "20180517_FIRE_rm-n-mobo-c",
-   "camera": "rm-n-mobo-c",
+   "camera": "rm-n",
    "date": "20180517",
    "n_frames": 81,
    "offset_min": -2400,
@@ -726,7 +726,7 @@
   },
   {
    "sequence": "20180517_FIRE_smer-tcs10-mobo-c",
-   "camera": "smer-tcs10-mobo-c",
+   "camera": "smer-tcs10",
    "date": "20180517",
    "n_frames": 81,
    "offset_min": -2400,
@@ -738,7 +738,7 @@
   },
   {
    "sequence": "20180522_FIRE_rm-e-mobo-c",
-   "camera": "rm-e-mobo-c",
+   "camera": "rm-e",
    "date": "20180522",
    "n_frames": 81,
    "offset_min": -2400,
@@ -750,7 +750,7 @@
   },
   {
    "sequence": "20180602_Alison_sp-s-mobo-c",
-   "camera": "sp-s-mobo-c",
+   "camera": "sp-s",
    "date": "20180602",
    "n_frames": 81,
    "offset_min": -2400,
@@ -762,7 +762,7 @@
   },
   {
    "sequence": "20180602_Alison_sp-w-mobo-c",
-   "camera": "sp-w-mobo-c",
+   "camera": "sp-w",
    "date": "20180602",
    "n_frames": 81,
    "offset_min": -2400,
@@ -774,7 +774,7 @@
   },
   {
    "sequence": "20180602_FIRE_rm-n-mobo-c",
-   "camera": "rm-n-mobo-c",
+   "camera": "rm-n",
    "date": "20180602",
    "n_frames": 81,
    "offset_min": -2400,
@@ -786,7 +786,7 @@
   },
   {
    "sequence": "20180602_FIRE_smer-tcs8-mobo-c",
-   "camera": "smer-tcs8-mobo-c",
+   "camera": "smer-tcs8",
    "date": "20180602",
    "n_frames": 81,
    "offset_min": -2400,
@@ -798,7 +798,7 @@
   },
   {
    "sequence": "20180602_FIRE_smer-tcs9-mobo-c",
-   "camera": "smer-tcs9-mobo-c",
+   "camera": "smer-tcs9",
    "date": "20180602",
    "n_frames": 81,
    "offset_min": -2400,
@@ -810,7 +810,7 @@
   },
   {
    "sequence": "20180603_FIRE_bl-s-mobo-c",
-   "camera": "bl-s-mobo-c",
+   "camera": "bl-s",
    "date": "20180603",
    "n_frames": 81,
    "offset_min": -2400,
@@ -822,7 +822,7 @@
   },
   {
    "sequence": "20180603_FIRE_rm-w-mobo-c",
-   "camera": "rm-w-mobo-c",
+   "camera": "rm-w",
    "date": "20180603",
    "n_frames": 81,
    "offset_min": -2400,
@@ -834,7 +834,7 @@
   },
   {
    "sequence": "20180603_FIRE_sm-n-mobo-c",
-   "camera": "sm-n-mobo-c",
+   "camera": "sm-n",
    "date": "20180603",
    "n_frames": 81,
    "offset_min": -2400,
@@ -846,7 +846,7 @@
   },
   {
    "sequence": "20180603_FIRE_sm-w-mobo-c",
-   "camera": "sm-w-mobo-c",
+   "camera": "sm-w",
    "date": "20180603",
    "n_frames": 81,
    "offset_min": -2400,
@@ -858,7 +858,7 @@
   },
   {
    "sequence": "20180603_FIRE_smer-tcs8-mobo-c",
-   "camera": "smer-tcs8-mobo-c",
+   "camera": "smer-tcs8",
    "date": "20180603",
    "n_frames": 81,
    "offset_min": -2400,
@@ -870,7 +870,7 @@
   },
   {
    "sequence": "20180603_FIRE_smer-tcs9-mobo-c",
-   "camera": "smer-tcs9-mobo-c",
+   "camera": "smer-tcs9",
    "date": "20180603",
    "n_frames": 81,
    "offset_min": -2400,
@@ -882,7 +882,7 @@
   },
   {
    "sequence": "20180605_FIRE_rm-w-mobo-c",
-   "camera": "rm-w-mobo-c",
+   "camera": "rm-w",
    "date": "20180605",
    "n_frames": 81,
    "offset_min": -2400,
@@ -894,7 +894,7 @@
   },
   {
    "sequence": "20180605_FIRE_smer-tcs9-mobo-c",
-   "camera": "smer-tcs9-mobo-c",
+   "camera": "smer-tcs9",
    "date": "20180605",
    "n_frames": 81,
    "offset_min": -2400,
@@ -906,7 +906,7 @@
   },
   {
    "sequence": "20180606_FIRE_lo-s-mobo-c",
-   "camera": "lo-s-mobo-c",
+   "camera": "lo-s",
    "date": "20180606",
    "n_frames": 81,
    "offset_min": -2400,
@@ -918,7 +918,7 @@
   },
   {
    "sequence": "20180606_FIRE_ml-s-mobo-c",
-   "camera": "ml-s-mobo-c",
+   "camera": "ml-s",
    "date": "20180606",
    "n_frames": 81,
    "offset_min": -2400,
@@ -930,7 +930,7 @@
   },
   {
    "sequence": "20180606_FIRE_pi-e-mobo-c",
-   "camera": "pi-e-mobo-c",
+   "camera": "pi-e",
    "date": "20180606",
    "n_frames": 81,
    "offset_min": -2400,
@@ -942,7 +942,7 @@
   },
   {
    "sequence": "20180611_fallbrook_rm-w-mobo-c",
-   "camera": "rm-w-mobo-c",
+   "camera": "rm-w",
    "date": "20180611",
    "n_frames": 81,
    "offset_min": -2400,
@@ -954,7 +954,7 @@
   },
   {
    "sequence": "20180612_FIRE_rm-w-mobo-c",
-   "camera": "rm-w-mobo-c",
+   "camera": "rm-w",
    "date": "20180612",
    "n_frames": 81,
    "offset_min": -2400,
@@ -966,7 +966,7 @@
   },
   {
    "sequence": "20180612_FIRE_smer-tcs9-mobo-c",
-   "camera": "smer-tcs9-mobo-c",
+   "camera": "smer-tcs9",
    "date": "20180612",
    "n_frames": 81,
    "offset_min": -2400,
@@ -978,7 +978,7 @@
   },
   {
    "sequence": "20180614_Bridle_hp-n-mobo-c",
-   "camera": "hp-n-mobo-c",
+   "camera": "hp-n",
    "date": "20180614",
    "n_frames": 81,
    "offset_min": -2400,
@@ -990,7 +990,7 @@
   },
   {
    "sequence": "20180614_FIRE_hp-s-mobo-c",
-   "camera": "hp-s-mobo-c",
+   "camera": "hp-s",
    "date": "20180614",
    "n_frames": 68,
    "offset_min": -2400,
@@ -1002,7 +1002,7 @@
   },
   {
    "sequence": "20180614_Hope_wc-e-mobo-c",
-   "camera": "wc-e-mobo-c",
+   "camera": "wc-e",
    "date": "20180614",
    "n_frames": 81,
    "offset_min": -2400,
@@ -1014,7 +1014,7 @@
   },
   {
    "sequence": "20180704_Benton_hp-n-mobo-c",
-   "camera": "hp-n-mobo-c",
+   "camera": "hp-n",
    "date": "20180704",
    "n_frames": 81,
    "offset_min": -2400,
@@ -1026,7 +1026,7 @@
   },
   {
    "sequence": "20180706_FIRE_sm-e-mobo-c",
-   "camera": "sm-e-mobo-c",
+   "camera": "sm-e",
    "date": "20180706",
    "n_frames": 81,
    "offset_min": -2400,
@@ -1038,7 +1038,7 @@
   },
   {
    "sequence": "20180706_FIRE_sm-n-mobo-c",
-   "camera": "sm-n-mobo-c",
+   "camera": "sm-n",
    "date": "20180706",
    "n_frames": 70,
    "offset_min": -2400,
@@ -1050,7 +1050,7 @@
   },
   {
    "sequence": "20180706_FIRE_wc-e-mobo-c",
-   "camera": "wc-e-mobo-c",
+   "camera": "wc-e",
    "date": "20180706",
    "n_frames": 69,
    "offset_min": -2400,
@@ -1062,7 +1062,7 @@
   },
   {
    "sequence": "20180706_West_lp-n-mobo-c",
-   "camera": "lp-n-mobo-c",
+   "camera": "lp-n",
    "date": "20180706",
    "n_frames": 81,
    "offset_min": -2400,
@@ -1074,7 +1074,7 @@
   },
   {
    "sequence": "20180717_otay_om-s-mobo-c",
-   "camera": "om-s-mobo-c",
+   "camera": "om-s",
    "date": "20180717",
    "n_frames": 81,
    "offset_min": -2400,
@@ -1086,7 +1086,7 @@
   },
   {
    "sequence": "20180718_FIRE_syp-w-mobo-c",
-   "camera": "syp-w-mobo-c",
+   "camera": "syp-w",
    "date": "20180718",
    "n_frames": 81,
    "offset_min": -2400,
@@ -1098,7 +1098,7 @@
   },
   {
    "sequence": "20180719_Skyline_sp-n-mobo-c",
-   "camera": "sp-n-mobo-c",
+   "camera": "sp-n",
    "date": "20180719",
    "n_frames": 81,
    "offset_min": -2400,
@@ -1110,7 +1110,7 @@
   },
   {
    "sequence": "20180720_Cinnamon_wc-e-mobo-c",
-   "camera": "wc-e-mobo-c",
+   "camera": "wc-e",
    "date": "20180720",
    "n_frames": 81,
    "offset_min": -2400,
@@ -1122,7 +1122,7 @@
   },
   {
    "sequence": "20180720_FIRE_syp-w-mobo-c",
-   "camera": "syp-w-mobo-c",
+   "camera": "syp-w",
    "date": "20180720",
    "n_frames": 81,
    "offset_min": -2400,
@@ -1134,7 +1134,7 @@
   },
   {
    "sequence": "20180723_FIRE_tp-e-mobo-c",
-   "camera": "tp-e-mobo-c",
+   "camera": "tp-e",
    "date": "20180723",
    "n_frames": 81,
    "offset_min": -2400,
@@ -1146,7 +1146,7 @@
   },
   {
    "sequence": "20180725_Cranston_hp-n-mobo-c",
-   "camera": "hp-n-mobo-c",
+   "camera": "hp-n",
    "date": "20180725",
    "n_frames": 81,
    "offset_min": -2400,
@@ -1158,7 +1158,7 @@
   },
   {
    "sequence": "20180725_Cranston_sp-e-mobo-c",
-   "camera": "sp-e-mobo-c",
+   "camera": "sp-e",
    "date": "20180725",
    "n_frames": 81,
    "offset_min": -2400,
@@ -1170,7 +1170,7 @@
   },
   {
    "sequence": "20180725_FIRE_smer-tcs10-mobo-c",
-   "camera": "smer-tcs10-mobo-c",
+   "camera": "smer-tcs10",
    "date": "20180725",
    "n_frames": 81,
    "offset_min": -2400,
@@ -1182,7 +1182,7 @@
   },
   {
    "sequence": "20180726_FIRE_so-n-mobo-c",
-   "camera": "so-n-mobo-c",
+   "camera": "so-n",
    "date": "20180726",
    "n_frames": 81,
    "offset_min": -2400,
@@ -1194,7 +1194,7 @@
   },
   {
    "sequence": "20180726_FIRE_so-w-mobo-c",
-   "camera": "so-w-mobo-c",
+   "camera": "so-w",
    "date": "20180726",
    "n_frames": 81,
    "offset_min": -2400,
@@ -1206,7 +1206,7 @@
   },
   {
    "sequence": "20180727_FIRE_bh-n-mobo-c",
-   "camera": "bh-n-mobo-c",
+   "camera": "bh-n",
    "date": "20180727",
    "n_frames": 81,
    "offset_min": -2400,
@@ -1218,7 +1218,7 @@
   },
   {
    "sequence": "20180727_FIRE_bh-s-mobo-c",
-   "camera": "bh-s-mobo-c",
+   "camera": "bh-s",
    "date": "20180727",
    "n_frames": 81,
    "offset_min": -2400,
@@ -1230,7 +1230,7 @@
   },
   {
    "sequence": "20180727_FIRE_bl-e-mobo-c",
-   "camera": "bl-e-mobo-c",
+   "camera": "bl-e",
    "date": "20180727",
    "n_frames": 81,
    "offset_min": -2400,
@@ -1242,7 +1242,7 @@
   },
   {
    "sequence": "20180727_FIRE_mg-w-mobo-c",
-   "camera": "mg-w-mobo-c",
+   "camera": "mg-w",
    "date": "20180727",
    "n_frames": 81,
    "offset_min": -2400,
@@ -1254,7 +1254,7 @@
   },
   {
    "sequence": "20180727_FIRE_wc-n-mobo-c",
-   "camera": "wc-n-mobo-c",
+   "camera": "wc-n",
    "date": "20180727",
    "n_frames": 81,
    "offset_min": -2400,
@@ -1266,7 +1266,7 @@
   },
   {
    "sequence": "20180728_FIRE_rm-w-mobo-c",
-   "camera": "rm-w-mobo-c",
+   "camera": "rm-w",
    "date": "20180728",
    "n_frames": 81,
    "offset_min": -2400,
@@ -1278,7 +1278,7 @@
   },
   {
    "sequence": "20180728_FIRE_smer-tcs9-mobo-c",
-   "camera": "smer-tcs9-mobo-c",
+   "camera": "smer-tcs9",
    "date": "20180728",
    "n_frames": 81,
    "offset_min": -2400,
@@ -1290,7 +1290,7 @@
   },
   {
    "sequence": "20180806_FIRE_mg-s-mobo-c",
-   "camera": "mg-s-mobo-c",
+   "camera": "mg-s",
    "date": "20180806",
    "n_frames": 78,
    "offset_min": -2400,
@@ -1302,7 +1302,7 @@
   },
   {
    "sequence": "20180806_FIRE_vo-w-mobo-c",
-   "camera": "vo-w-mobo-c",
+   "camera": "vo-w",
    "date": "20180806",
    "n_frames": 81,
    "offset_min": -2400,
@@ -1314,7 +1314,7 @@
   },
   {
    "sequence": "20180806_Holy_sp-s-mobo-c",
-   "camera": "sp-s-mobo-c",
+   "camera": "sp-s",
    "date": "20180806",
    "n_frames": 72,
    "offset_min": -2400,
@@ -1326,7 +1326,7 @@
   },
   {
    "sequence": "20180806_Holy_sp-s-mobo-m",
-   "camera": "sp-s-mobo-m",
+   "camera": "sp-s",
    "date": "20180806",
    "n_frames": 73,
    "offset_min": -2400,
@@ -1338,7 +1338,7 @@
   },
   {
    "sequence": "20180809_FIRE_bh-s-mobo-c",
-   "camera": "bh-s-mobo-c",
+   "camera": "bh-s",
    "date": "20180809",
    "n_frames": 80,
    "offset_min": -2366,
@@ -1350,7 +1350,7 @@
   },
   {
    "sequence": "20180809_FIRE_bl-e-mobo-c",
-   "camera": "bl-e-mobo-c",
+   "camera": "bl-e",
    "date": "20180809",
    "n_frames": 81,
    "offset_min": -2400,
@@ -1362,7 +1362,7 @@
   },
   {
    "sequence": "20180809_FIRE_mg-w-mobo-c",
-   "camera": "mg-w-mobo-c",
+   "camera": "mg-w",
    "date": "20180809",
    "n_frames": 81,
    "offset_min": -2400,
@@ -1374,7 +1374,7 @@
   },
   {
    "sequence": "20180813_FIRE_bh-s-mobo-c",
-   "camera": "bh-s-mobo-c",
+   "camera": "bh-s",
    "date": "20180813",
    "n_frames": 81,
    "offset_min": -2400,
@@ -1386,7 +1386,7 @@
   },
   {
    "sequence": "20180813_FIRE_bl-n-mobo-c",
-   "camera": "bl-n-mobo-c",
+   "camera": "bl-n",
    "date": "20180813",
    "n_frames": 81,
    "offset_min": -2400,
@@ -1398,7 +1398,7 @@
   },
   {
    "sequence": "20180813_FIRE_mg-w-mobo-c",
-   "camera": "mg-w-mobo-c",
+   "camera": "mg-w",
    "date": "20180813",
    "n_frames": 81,
    "offset_min": -2400,
@@ -1410,7 +1410,7 @@
   },
   {
    "sequence": "20180827_Holyflareup_sp-e-mobo-c",
-   "camera": "sp-e-mobo-c",
+   "camera": "sp-e",
    "date": "20180827",
    "n_frames": 81,
    "offset_min": -2400,
@@ -1422,7 +1422,7 @@
   },
   {
    "sequence": "20180910_FIRE_smer-tcs8-mobo-c",
-   "camera": "smer-tcs8-mobo-c",
+   "camera": "smer-tcs8",
    "date": "20180910",
    "n_frames": 81,
    "offset_min": -2400,
@@ -1434,7 +1434,7 @@
   },
   {
    "sequence": "20180919_FIRE_rm-e-mobo-c",
-   "camera": "rm-e-mobo-c",
+   "camera": "rm-e",
    "date": "20180919",
    "n_frames": 81,
    "offset_min": -2400,
@@ -1446,7 +1446,7 @@
   },
   {
    "sequence": "20181112_house_wc-n-mobo-c",
-   "camera": "wc-n-mobo-c",
+   "camera": "wc-n",
    "date": "20181112",
    "n_frames": 71,
    "offset_min": -2400,
@@ -1458,7 +1458,7 @@
   },
   {
    "sequence": "20190529_94Fire_lp-s-mobo-c",
-   "camera": "lp-s-mobo-c",
+   "camera": "lp-s",
    "date": "20190529",
    "n_frames": 81,
    "offset_min": -2400,
@@ -1470,7 +1470,7 @@
   },
   {
    "sequence": "20190529_94Fire_om-n-mobo-c",
-   "camera": "om-n-mobo-c",
+   "camera": "om-n",
    "date": "20190529",
    "n_frames": 81,
    "offset_min": -2400,
@@ -1482,7 +1482,7 @@
   },
   {
    "sequence": "20190610_FIRE_bh-w-mobo-c",
-   "camera": "bh-w-mobo-c",
+   "camera": "bh-w",
    "date": "20190610",
    "n_frames": 81,
    "offset_min": -2400,
@@ -1494,7 +1494,7 @@
   },
   {
    "sequence": "20190610_Pauma_bh-w-mobo-c",
-   "camera": "bh-w-mobo-c",
+   "camera": "bh-w",
    "date": "20190610",
    "n_frames": 80,
    "offset_min": -2384,
@@ -1506,7 +1506,7 @@
   },
   {
    "sequence": "20190610_Pauma_bh-w-mobo-m",
-   "camera": "bh-w-mobo-m",
+   "camera": "bh-w",
    "date": "20190610",
    "n_frames": 80,
    "offset_min": -2383,
@@ -1518,7 +1518,7 @@
   },
   {
    "sequence": "20190620_FIRE_rm-w-mobo-c",
-   "camera": "rm-w-mobo-c",
+   "camera": "rm-w",
    "date": "20190620",
    "n_frames": 81,
    "offset_min": -2400,
@@ -1530,7 +1530,7 @@
   },
   {
    "sequence": "20190620_FIRE_smer-tcs9-mobo-c",
-   "camera": "smer-tcs9-mobo-c",
+   "camera": "smer-tcs9",
    "date": "20190620",
    "n_frames": 72,
    "offset_min": -2400,
@@ -1542,7 +1542,7 @@
   },
   {
    "sequence": "20190629_FIRE_hp-n-mobo-c",
-   "camera": "hp-n-mobo-c",
+   "camera": "hp-n",
    "date": "20190629",
    "n_frames": 57,
    "offset_min": -2400,
@@ -1554,7 +1554,7 @@
   },
   {
    "sequence": "20190712_CottonwoodFire_lp-s-mobo-c",
-   "camera": "lp-s-mobo-c",
+   "camera": "lp-s",
    "date": "20190712",
    "n_frames": 81,
    "offset_min": -2400,
@@ -1566,7 +1566,7 @@
   },
   {
    "sequence": "20190712_FIRE_om-e-mobo-c",
-   "camera": "om-e-mobo-c",
+   "camera": "om-e",
    "date": "20190712",
    "n_frames": 81,
    "offset_min": -2400,
@@ -1578,7 +1578,7 @@
   },
   {
    "sequence": "20190712_RockHouse_wc-e-mobo-c",
-   "camera": "wc-e-mobo-c",
+   "camera": "wc-e",
    "date": "20190712",
    "n_frames": 79,
    "offset_min": -2341,
@@ -1590,7 +1590,7 @@
   },
   {
    "sequence": "20190714_MLOSouth_lo-s-mobo-c",
-   "camera": "lo-s-mobo-c",
+   "camera": "lo-s",
    "date": "20190714",
    "n_frames": 81,
    "offset_min": -2400,
@@ -1602,7 +1602,7 @@
   },
   {
    "sequence": "20190714_PinosSouth_pi-s-mobo-c",
-   "camera": "pi-s-mobo-c",
+   "camera": "pi-s",
    "date": "20190714",
    "n_frames": 81,
    "offset_min": -2400,
@@ -1614,7 +1614,7 @@
   },
   {
    "sequence": "20190715_MLOSouth1_lo-s-mobo-c",
-   "camera": "lo-s-mobo-c",
+   "camera": "lo-s",
    "date": "20190715",
    "n_frames": 81,
    "offset_min": -2400,
@@ -1626,7 +1626,7 @@
   },
   {
    "sequence": "20190715_MLOSouth2_lo-s-mobo-c",
-   "camera": "lo-s-mobo-c",
+   "camera": "lo-s",
    "date": "20190715",
    "n_frames": 81,
    "offset_min": -2400,
@@ -1638,7 +1638,7 @@
   },
   {
    "sequence": "20190715_MLOSouth3_lo-s-mobo-c",
-   "camera": "lo-s-mobo-c",
+   "camera": "lo-s",
    "date": "20190715",
    "n_frames": 81,
    "offset_min": -2400,
@@ -1650,7 +1650,7 @@
   },
   {
    "sequence": "20190716_FIRE_bl-s-mobo-c",
-   "camera": "bl-s-mobo-c",
+   "camera": "bl-s",
    "date": "20190716",
    "n_frames": 70,
    "offset_min": -2400,
@@ -1662,7 +1662,7 @@
   },
   {
    "sequence": "20190716_FIRE_mg-n-mobo-c",
-   "camera": "mg-n-mobo-c",
+   "camera": "mg-n",
    "date": "20190716",
    "n_frames": 68,
    "offset_min": -2400,
@@ -1674,7 +1674,7 @@
   },
   {
    "sequence": "20190716_FIRE_so-w-mobo-c",
-   "camera": "so-w-mobo-c",
+   "camera": "so-w",
    "date": "20190716",
    "n_frames": 72,
    "offset_min": -2400,
@@ -1686,7 +1686,7 @@
   },
   {
    "sequence": "20190716_Meadowfire_hp-n-mobo-c",
-   "camera": "hp-n-mobo-c",
+   "camera": "hp-n",
    "date": "20190716",
    "n_frames": 70,
    "offset_min": -2400,
@@ -1698,7 +1698,7 @@
   },
   {
    "sequence": "20190716_Riverfire_rm-w-mobo-c",
-   "camera": "rm-w-mobo-c",
+   "camera": "rm-w",
    "date": "20190716",
    "n_frames": 80,
    "offset_min": -2400,
@@ -1710,7 +1710,7 @@
   },
   {
    "sequence": "20190717_FIRE_lp-n-mobo-c",
-   "camera": "lp-n-mobo-c",
+   "camera": "lp-n",
    "date": "20190717",
    "n_frames": 81,
    "offset_min": -2400,
@@ -1722,7 +1722,7 @@
   },
   {
    "sequence": "20190717_FIRE_pi-w-mobo-c",
-   "camera": "pi-w-mobo-c",
+   "camera": "pi-w",
    "date": "20190717",
    "n_frames": 81,
    "offset_min": -2400,
@@ -1734,7 +1734,7 @@
   },
   {
    "sequence": "20190728_Dehesa_lp-n-mobo",
-   "camera": "lp-n-mobo",
+   "camera": "lp-n",
    "date": "20190728",
    "n_frames": 80,
    "offset_min": -2400,
@@ -1746,7 +1746,7 @@
   },
   {
    "sequence": "20190728_FIRE_om-n-mobo-c",
-   "camera": "om-n-mobo-c",
+   "camera": "om-n",
    "date": "20190728",
    "n_frames": 79,
    "offset_min": -2400,
@@ -1758,7 +1758,7 @@
   },
   {
    "sequence": "20190728_FIRE_sp-n-mobo-c",
-   "camera": "sp-n-mobo-c",
+   "camera": "sp-n",
    "date": "20190728",
    "n_frames": 81,
    "offset_min": -2400,
@@ -1770,7 +1770,7 @@
   },
   {
    "sequence": "20190801_Caliente_om-w-mobo",
-   "camera": "om-w-mobo",
+   "camera": "om-w",
    "date": "20190801",
    "n_frames": 81,
    "offset_min": -2400,
@@ -1782,7 +1782,7 @@
   },
   {
    "sequence": "20190803_OtaySouth_lp-s-mobo",
-   "camera": "lp-s-mobo",
+   "camera": "lp-s",
    "date": "20190803",
    "n_frames": 79,
    "offset_min": -2400,
@@ -1794,7 +1794,7 @@
   },
   {
    "sequence": "20190803_OtaySouth_om-s-mobo",
-   "camera": "om-s-mobo",
+   "camera": "om-s",
    "date": "20190803",
    "n_frames": 79,
    "offset_min": -2400,
@@ -1806,7 +1806,7 @@
   },
   {
    "sequence": "20190803_Sage_om-n-mobo",
-   "camera": "om-n-mobo",
+   "camera": "om-n",
    "date": "20190803",
    "n_frames": 73,
    "offset_min": -2400,
@@ -1818,7 +1818,7 @@
   },
   {
    "sequence": "20190805_FIRE_sp-e-mobo-c",
-   "camera": "sp-e-mobo-c",
+   "camera": "sp-e",
    "date": "20190805",
    "n_frames": 77,
    "offset_min": -2400,
@@ -1830,7 +1830,7 @@
   },
   {
    "sequence": "20190809_PinosSouth_pi-s-mobo",
-   "camera": "pi-s-mobo",
+   "camera": "pi-s",
    "date": "20190809",
    "n_frames": 41,
    "offset_min": -2400,
@@ -1842,7 +1842,7 @@
   },
   {
    "sequence": "20190810_SantaFire_rm-w-mobo",
-   "camera": "rm-w-mobo",
+   "camera": "rm-w",
    "date": "20190810",
    "n_frames": 81,
    "offset_min": -2400,
@@ -1854,7 +1854,7 @@
   },
   {
    "sequence": "20190813_FIRE_69bravo-e-mobo-c",
-   "camera": "69bravo-e-mobo-c",
+   "camera": "69bravo-e",
    "date": "20190813",
    "n_frames": 81,
    "offset_min": -2400,
@@ -1866,7 +1866,7 @@
   },
   {
    "sequence": "20190813_Topanga_69bravo-n-mobo",
-   "camera": "69bravo-n-mobo",
+   "camera": "69bravo-n",
    "date": "20190813",
    "n_frames": 81,
    "offset_min": -2400,
@@ -1878,7 +1878,7 @@
   },
   {
    "sequence": "20190814_Border_lp-s-mobo",
-   "camera": "lp-s-mobo",
+   "camera": "lp-s",
    "date": "20190814",
    "n_frames": 80,
    "offset_min": -2400,
@@ -1890,7 +1890,7 @@
   },
   {
    "sequence": "20190814_FIRE-pi-s-mobo-c",
-   "camera": "20190814_FIRE-pi-s-mobo-c",
+   "camera": "pi-s",
    "date": "20190814",
    "n_frames": 80,
    "offset_min": -2399,
@@ -1902,7 +1902,7 @@
   },
   {
    "sequence": "20190814_FIRE_om-e-mobo-c",
-   "camera": "om-e-mobo-c",
+   "camera": "om-e",
    "date": "20190814",
    "n_frames": 79,
    "offset_min": -2400,
@@ -1914,7 +1914,7 @@
   },
   {
    "sequence": "20190825_FIRE-smer-tcs8-mobo-c",
-   "camera": "20190825_FIRE-smer-tcs8-mobo-c",
+   "camera": "smer-tcs8",
    "date": "20190825",
    "n_frames": 80,
    "offset_min": -2400,
@@ -1926,7 +1926,7 @@
   },
   {
    "sequence": "20190825_FIRE_sm-w-mobo-c",
-   "camera": "sm-w-mobo-c",
+   "camera": "sm-w",
    "date": "20190825",
    "n_frames": 75,
    "offset_min": -2400,
@@ -1938,7 +1938,7 @@
   },
   {
    "sequence": "20190826_FIRE_pi-s-mobo-c",
-   "camera": "pi-s-mobo-c",
+   "camera": "pi-s",
    "date": "20190826",
    "n_frames": 80,
    "offset_min": -2400,
@@ -1950,7 +1950,7 @@
   },
   {
    "sequence": "20190826_FIRE_rm-w-mobo-c",
-   "camera": "rm-w-mobo-c",
+   "camera": "rm-w",
    "date": "20190826",
    "n_frames": 80,
    "offset_min": -2343,
@@ -1962,7 +1962,7 @@
   },
   {
    "sequence": "20190826_FIRE_smer-tcs9-mobo-c",
-   "camera": "smer-tcs9-mobo-c",
+   "camera": "smer-tcs9",
    "date": "20190826",
    "n_frames": 80,
    "offset_min": -2400,
@@ -1974,7 +1974,7 @@
   },
   {
    "sequence": "20190827_FIRE_so-w-mobo-c",
-   "camera": "so-w-mobo-c",
+   "camera": "so-w",
    "date": "20190827",
    "n_frames": 81,
    "offset_min": -2400,
@@ -1986,7 +1986,7 @@
   },
   {
    "sequence": "20190829_FIRE_bl-n-mobo-c",
-   "camera": "bl-n-mobo-c",
+   "camera": "bl-n",
    "date": "20190829",
    "n_frames": 81,
    "offset_min": -2400,
@@ -1998,7 +1998,7 @@
   },
   {
    "sequence": "20190829_FIRE_pi-e-mobo-c",
-   "camera": "pi-e-mobo-c",
+   "camera": "pi-e",
    "date": "20190829",
    "n_frames": 81,
    "offset_min": -2400,
@@ -2010,7 +2010,7 @@
   },
   {
    "sequence": "20190829_FIRE_rm-w-mobo-c",
-   "camera": "rm-w-mobo-c",
+   "camera": "rm-w",
    "date": "20190829",
    "n_frames": 81,
    "offset_min": -2400,
@@ -2022,7 +2022,7 @@
   },
   {
    "sequence": "20190829_FIRE_smer-tcs8-mobo-c",
-   "camera": "smer-tcs8-mobo-c",
+   "camera": "smer-tcs8",
    "date": "20190829",
    "n_frames": 76,
    "offset_min": -2342,
@@ -2034,7 +2034,7 @@
   },
   {
    "sequence": "20190913_FIRE_lp-n-mobo-c",
-   "camera": "lp-n-mobo-c",
+   "camera": "lp-n",
    "date": "20190913",
    "n_frames": 80,
    "offset_min": -2341,
@@ -2046,7 +2046,7 @@
   },
   {
    "sequence": "20190915_FIRE_rm-n-mobo-c",
-   "camera": "rm-n-mobo-c",
+   "camera": "rm-n",
    "date": "20190915",
    "n_frames": 78,
    "offset_min": -2398,
@@ -2058,7 +2058,7 @@
   },
   {
    "sequence": "20190922_FIRE_ml-w-mobo-c",
-   "camera": "ml-w-mobo-c",
+   "camera": "ml-w",
    "date": "20190922",
    "n_frames": 81,
    "offset_min": -2400,
@@ -2070,7 +2070,7 @@
   },
   {
    "sequence": "20190924_FIRE_bl-s-mobo-c",
-   "camera": "bl-s-mobo-c",
+   "camera": "bl-s",
    "date": "20190924",
    "n_frames": 79,
    "offset_min": -2400,
@@ -2082,7 +2082,7 @@
   },
   {
    "sequence": "20190924_FIRE_hp-s-mobo-c",
-   "camera": "hp-s-mobo-c",
+   "camera": "hp-s",
    "date": "20190924",
    "n_frames": 80,
    "offset_min": -2400,
@@ -2094,7 +2094,7 @@
   },
   {
    "sequence": "20190924_FIRE_lo-w-mobo-c",
-   "camera": "lo-w-mobo-c",
+   "camera": "lo-w",
    "date": "20190924",
    "n_frames": 79,
    "offset_min": -2343,
@@ -2106,7 +2106,7 @@
   },
   {
    "sequence": "20190924_FIRE_lp-n-mobo-c",
-   "camera": "lp-n-mobo-c",
+   "camera": "lp-n",
    "date": "20190924",
    "n_frames": 72,
    "offset_min": -2400,
@@ -2118,7 +2118,7 @@
   },
   {
    "sequence": "20190924_FIRE_ml-w-mobo-c",
-   "camera": "ml-w-mobo-c",
+   "camera": "ml-w",
    "date": "20190924",
    "n_frames": 80,
    "offset_min": -2400,
@@ -2130,7 +2130,7 @@
   },
   {
    "sequence": "20190924_FIRE_pi-w-mobo-c",
-   "camera": "pi-w-mobo-c",
+   "camera": "pi-w",
    "date": "20190924",
    "n_frames": 79,
    "offset_min": -2343,
@@ -2142,7 +2142,7 @@
   },
   {
    "sequence": "20190924_FIRE_sm-n-mobo-c",
-   "camera": "sm-n-mobo-c",
+   "camera": "sm-n",
    "date": "20190924",
    "n_frames": 76,
    "offset_min": -2343,
@@ -2154,7 +2154,7 @@
   },
   {
    "sequence": "20190924_FIRE_wc-e-mobo-c",
-   "camera": "wc-e-mobo-c",
+   "camera": "wc-e",
    "date": "20190924",
    "n_frames": 72,
    "offset_min": -2400,
@@ -2166,7 +2166,7 @@
   },
   {
    "sequence": "20190924_FIRE_wc-s-mobo-c",
-   "camera": "wc-s-mobo-c",
+   "camera": "wc-s",
    "date": "20190924",
    "n_frames": 70,
    "offset_min": -2343,
@@ -2178,7 +2178,7 @@
   },
   {
    "sequence": "20190925_FIRE_wc-e-mobo-c",
-   "camera": "wc-e-mobo-c",
+   "camera": "wc-e",
    "date": "20190925",
    "n_frames": 81,
    "offset_min": -2400,
@@ -2190,7 +2190,7 @@
   },
   {
    "sequence": "20190925_FIRE_wc-s-mobo-c",
-   "camera": "wc-s-mobo-c",
+   "camera": "wc-s",
    "date": "20190925",
    "n_frames": 81,
    "offset_min": -2400,
@@ -2202,7 +2202,7 @@
   },
   {
    "sequence": "20190930_FIRE_om-s-mobo-c",
-   "camera": "om-s-mobo-c",
+   "camera": "om-s",
    "date": "20190930",
    "n_frames": 80,
    "offset_min": -2344,
@@ -2214,7 +2214,7 @@
   },
   {
    "sequence": "20191001_FIRE_bh-w-mobo-c",
-   "camera": "bh-w-mobo-c",
+   "camera": "bh-w",
    "date": "20191001",
    "n_frames": 79,
    "offset_min": -2400,
@@ -2226,7 +2226,7 @@
   },
   {
    "sequence": "20191001_FIRE_lp-s-mobo-c",
-   "camera": "lp-s-mobo-c",
+   "camera": "lp-s",
    "date": "20191001",
    "n_frames": 80,
    "offset_min": -2341,
@@ -2238,7 +2238,7 @@
   },
   {
    "sequence": "20191001_FIRE_om-e-mobo-c",
-   "camera": "om-e-mobo-c",
+   "camera": "om-e",
    "date": "20191001",
    "n_frames": 79,
    "offset_min": -2341,
@@ -2250,7 +2250,7 @@
   },
   {
    "sequence": "20191001_FIRE_om-s-mobo-c",
-   "camera": "om-s-mobo-c",
+   "camera": "om-s",
    "date": "20191001",
    "n_frames": 60,
    "offset_min": -1140,
@@ -2262,7 +2262,7 @@
   },
   {
    "sequence": "20191001_FIRE_rm-w-mobo-c",
-   "camera": "rm-w-mobo-c",
+   "camera": "rm-w",
    "date": "20191001",
    "n_frames": 81,
    "offset_min": -2400,
@@ -2274,7 +2274,7 @@
   },
   {
    "sequence": "20191001_FIRE_smer-tcs9-mobo-c",
-   "camera": "smer-tcs9-mobo-c",
+   "camera": "smer-tcs9",
    "date": "20191001",
    "n_frames": 80,
    "offset_min": -2400,
@@ -2286,7 +2286,7 @@
   },
   {
    "sequence": "20191003_FIRE_om-s-mobo-c",
-   "camera": "om-s-mobo-c",
+   "camera": "om-s",
    "date": "20191003",
    "n_frames": 77,
    "offset_min": -2342,
@@ -2298,7 +2298,7 @@
   },
   {
    "sequence": "20191003_FIRE_rm-w-mobo-c",
-   "camera": "rm-w-mobo-c",
+   "camera": "rm-w",
    "date": "20191003",
    "n_frames": 81,
    "offset_min": -2400,
@@ -2310,7 +2310,7 @@
   },
   {
    "sequence": "20191003_FIRE_smer-tcs9-mobo-c",
-   "camera": "smer-tcs9-mobo-c",
+   "camera": "smer-tcs9",
    "date": "20191003",
    "n_frames": 77,
    "offset_min": -2400,
@@ -2322,7 +2322,7 @@
   },
   {
    "sequence": "20191005_FIRE_bm-e-mobo-c",
-   "camera": "bm-e-mobo-c",
+   "camera": "bm-e",
    "date": "20191005",
    "n_frames": 79,
    "offset_min": -2400,
@@ -2334,7 +2334,7 @@
   },
   {
    "sequence": "20191005_FIRE_hp-s-mobo-c",
-   "camera": "hp-s-mobo-c",
+   "camera": "hp-s",
    "date": "20191005",
    "n_frames": 81,
    "offset_min": -2400,
@@ -2346,7 +2346,7 @@
   },
   {
    "sequence": "20191005_FIRE_vo-n-mobo-c",
-   "camera": "vo-n-mobo-c",
+   "camera": "vo-n",
    "date": "20191005",
    "n_frames": 77,
    "offset_min": -2400,
@@ -2358,7 +2358,7 @@
   },
   {
    "sequence": "20191005_FIRE_wc-e-mobo-c",
-   "camera": "wc-e-mobo-c",
+   "camera": "wc-e",
    "date": "20191005",
    "n_frames": 79,
    "offset_min": -2399,
@@ -2370,7 +2370,7 @@
   },
   {
    "sequence": "20191005_FIRE_wc-n-mobo-c",
-   "camera": "wc-n-mobo-c",
+   "camera": "wc-n",
    "date": "20191005",
    "n_frames": 78,
    "offset_min": -2400,
@@ -2382,7 +2382,7 @@
   },
   {
    "sequence": "20191006_FIRE_lo-s-mobo-c",
-   "camera": "lo-s-mobo-c",
+   "camera": "lo-s",
    "date": "20191006",
    "n_frames": 79,
    "offset_min": -2400,
@@ -2394,7 +2394,7 @@
   },
   {
    "sequence": "20191006_FIRE_lo-w-mobo-c",
-   "camera": "lo-w-mobo-c",
+   "camera": "lo-w",
    "date": "20191006",
    "n_frames": 80,
    "offset_min": -2400,
@@ -2406,7 +2406,7 @@
   },
   {
    "sequence": "20191006_FIRE_lp-e-mobo-c",
-   "camera": "lp-e-mobo-c",
+   "camera": "lp-e",
    "date": "20191006",
    "n_frames": 72,
    "offset_min": -2399,
@@ -2418,7 +2418,7 @@
   },
   {
    "sequence": "20191006_FIRE_lp-n-mobo-c",
-   "camera": "lp-n-mobo-c",
+   "camera": "lp-n",
    "date": "20191006",
    "n_frames": 73,
    "offset_min": -2400,
@@ -2430,7 +2430,7 @@
   },
   {
    "sequence": "20191006_FIRE_lp-s-mobo-c",
-   "camera": "lp-s-mobo-c",
+   "camera": "lp-s",
    "date": "20191006",
    "n_frames": 73,
    "offset_min": -2340,
@@ -2442,7 +2442,7 @@
   },
   {
    "sequence": "20191006_FIRE_ml-w-mobo-c",
-   "camera": "ml-w-mobo-c",
+   "camera": "ml-w",
    "date": "20191006",
    "n_frames": 81,
    "offset_min": -2400,
@@ -2454,7 +2454,7 @@
   },
   {
    "sequence": "20191006_FIRE_om-n-mobo-c",
-   "camera": "om-n-mobo-c",
+   "camera": "om-n",
    "date": "20191006",
    "n_frames": 78,
    "offset_min": -2400,
@@ -2466,7 +2466,7 @@
   },
   {
    "sequence": "20191006_FIRE_om-s-mobo-c",
-   "camera": "om-s-mobo-c",
+   "camera": "om-s",
    "date": "20191006",
    "n_frames": 77,
    "offset_min": -2346,
@@ -2478,7 +2478,7 @@
   },
   {
    "sequence": "20191006_FIRE_pi-s-mobo-c",
-   "camera": "pi-s-mobo-c",
+   "camera": "pi-s",
    "date": "20191006",
    "n_frames": 78,
    "offset_min": -2342,
@@ -2490,7 +2490,7 @@
   },
   {
    "sequence": "20191007_FIRE_lp-s-mobo-c",
-   "camera": "lp-s-mobo-c",
+   "camera": "lp-s",
    "date": "20191007",
    "n_frames": 81,
    "offset_min": -2400,
@@ -2502,7 +2502,7 @@
   },
   {
    "sequence": "20191007_FIRE_om-s-mobo-c",
-   "camera": "om-s-mobo-c",
+   "camera": "om-s",
    "date": "20191007",
    "n_frames": 81,
    "offset_min": -2400,
@@ -2514,7 +2514,7 @@
   },
   {
    "sequence": "20191007_FIRE_sm-s-mobo-c",
-   "camera": "sm-s-mobo-c",
+   "camera": "sm-s",
    "date": "20191007",
    "n_frames": 81,
    "offset_min": -2400,
@@ -2526,7 +2526,7 @@
   },
   {
    "sequence": "20191030_CopperCanyon_om-s-mobo-c",
-   "camera": "om-s-mobo-c",
+   "camera": "om-s",
    "date": "20191030",
    "n_frames": 81,
    "offset_min": -2400,
@@ -2538,7 +2538,7 @@
   },
   {
    "sequence": "20191030_CopperCanyon_om-s-mobo-m",
-   "camera": "om-s-mobo-m",
+   "camera": "om-s",
    "date": "20191030",
    "n_frames": 81,
    "offset_min": -2400,
@@ -2550,7 +2550,7 @@
   },
   {
    "sequence": "20200202_FIRE_hp-w-mobo-c",
-   "camera": "hp-w-mobo-c",
+   "camera": "hp-w",
    "date": "20200202",
    "n_frames": 81,
    "offset_min": -2400,
@@ -2562,7 +2562,7 @@
   },
   {
    "sequence": "20200205_FIRE_hp-w-mobo-c",
-   "camera": "hp-w-mobo-c",
+   "camera": "hp-w",
    "date": "20200205",
    "n_frames": 81,
    "offset_min": -2400,
@@ -2574,7 +2574,7 @@
   },
   {
    "sequence": "20200206_FIRE_ml-s-mobo-c",
-   "camera": "ml-s-mobo-c",
+   "camera": "ml-s",
    "date": "20200206",
    "n_frames": 81,
    "offset_min": -2400,
@@ -2586,7 +2586,7 @@
   },
   {
    "sequence": "20200226_FIRE_rm-e-mobo-c",
-   "camera": "rm-e-mobo-c",
+   "camera": "rm-e",
    "date": "20200226",
    "n_frames": 81,
    "offset_min": -2400,
@@ -2598,7 +2598,7 @@
   },
   {
    "sequence": "20200304_FIRE_rm-w-mobo-c",
-   "camera": "rm-w-mobo-c",
+   "camera": "rm-w",
    "date": "20200304",
    "n_frames": 81,
    "offset_min": -2400,
@@ -2610,7 +2610,7 @@
   },
   {
    "sequence": "20200306_FIRE_ml-s-mobo-c",
-   "camera": "ml-s-mobo-c",
+   "camera": "ml-s",
    "date": "20200306",
    "n_frames": 81,
    "offset_min": -2400,
@@ -2622,7 +2622,7 @@
   },
   {
    "sequence": "20200306_FIRE_mlo-n-mobo-c",
-   "camera": "mlo-n-mobo-c",
+   "camera": "mlo-n",
    "date": "20200306",
    "n_frames": 81,
    "offset_min": -2400,
@@ -2634,7 +2634,7 @@
   },
   {
    "sequence": "20200306_FIRE_pi-n-mobo-c",
-   "camera": "pi-n-mobo-c",
+   "camera": "pi-n",
    "date": "20200306",
    "n_frames": 81,
    "offset_min": -2400,
@@ -2646,7 +2646,7 @@
   },
   {
    "sequence": "20200521_FIRE_om-n-mobo-c",
-   "camera": "om-n-mobo-c",
+   "camera": "om-n",
    "date": "20200521",
    "n_frames": 81,
    "offset_min": -2400,
@@ -2658,7 +2658,7 @@
   },
   {
    "sequence": "20200521_FIRE_om-s-mobo-c",
-   "camera": "om-s-mobo-c",
+   "camera": "om-s",
    "date": "20200521",
    "n_frames": 81,
    "offset_min": -2400,
@@ -2670,7 +2670,7 @@
   },
   {
    "sequence": "20200521_FIRE_om-w-mobo-c",
-   "camera": "om-w-mobo-c",
+   "camera": "om-w",
    "date": "20200521",
    "n_frames": 81,
    "offset_min": -2400,
@@ -2682,7 +2682,7 @@
   },
   {
    "sequence": "20200521_VEGMGMT_bm-s-mobo-c",
-   "camera": "bm-s-mobo-c",
+   "camera": "bm-s",
    "date": "20200521",
    "n_frames": 81,
    "offset_min": -2400,
@@ -2694,7 +2694,7 @@
   },
   {
    "sequence": "20200521_VEGMGMT_ml-w-mobo-c",
-   "camera": "ml-w-mobo-c",
+   "camera": "ml-w",
    "date": "20200521",
    "n_frames": 81,
    "offset_min": -2400,
@@ -2706,7 +2706,7 @@
   },
   {
    "sequence": "20200521_VEGMGMT_wc-e-mobo-c",
-   "camera": "wc-e-mobo-c",
+   "camera": "wc-e",
    "date": "20200521",
    "n_frames": 81,
    "offset_min": -2400,
@@ -2718,7 +2718,7 @@
   },
   {
    "sequence": "20200529_StructFire_wc-e-mobo-c",
-   "camera": "wc-e-mobo-c",
+   "camera": "wc-e",
    "date": "20200529",
    "n_frames": 80,
    "offset_min": -2400,
@@ -2730,7 +2730,7 @@
   },
   {
    "sequence": "20200601_WILDLAND-DRILLS_ml-s-mobo-c",
-   "camera": "ml-s-mobo-c",
+   "camera": "ml-s",
    "date": "20200601",
    "n_frames": 81,
    "offset_min": -2400,
@@ -2742,7 +2742,7 @@
   },
   {
    "sequence": "20200601_WILDLAND-DRILLS_mlo-e-mobo-c",
-   "camera": "mlo-e-mobo-c",
+   "camera": "mlo-e",
    "date": "20200601",
    "n_frames": 81,
    "offset_min": -2400,
@@ -2754,7 +2754,7 @@
   },
   {
    "sequence": "20200601_WILDLAND-DRILLS_mlo-s-mobo-c",
-   "camera": "mlo-s-mobo-c",
+   "camera": "mlo-s",
    "date": "20200601",
    "n_frames": 81,
    "offset_min": -2400,
@@ -2766,7 +2766,7 @@
   },
   {
    "sequence": "20200601_WILDLAND-DRILLS_om-e-mobo-c",
-   "camera": "om-e-mobo-c",
+   "camera": "om-e",
    "date": "20200601",
    "n_frames": 81,
    "offset_min": -2400,
@@ -2778,7 +2778,7 @@
   },
   {
    "sequence": "20200601_WILDLAND-DRILLS_pi-e-mobo-c",
-   "camera": "pi-e-mobo-c",
+   "camera": "pi-e",
    "date": "20200601",
    "n_frames": 81,
    "offset_min": -2400,
@@ -2790,7 +2790,7 @@
   },
   {
    "sequence": "20200608_FIRE_rm-w-mobo-c",
-   "camera": "rm-w-mobo-c",
+   "camera": "rm-w",
    "date": "20200608",
    "n_frames": 81,
    "offset_min": -2400,
@@ -2802,7 +2802,7 @@
   },
   {
    "sequence": "20200611_skyline_lp-n-mobo-c",
-   "camera": "lp-n-mobo-c",
+   "camera": "lp-n",
    "date": "20200611",
    "n_frames": 81,
    "offset_min": -2400,
@@ -2814,7 +2814,7 @@
   },
   {
    "sequence": "20200614_DrumCanyon_syp-w-mobo-c",
-   "camera": "syp-w-mobo-c",
+   "camera": "syp-w",
    "date": "20200614",
    "n_frames": 81,
    "offset_min": -2400,
@@ -2826,7 +2826,7 @@
   },
   {
    "sequence": "20200615_Rainbow_rm-e-mobo-c",
-   "camera": "rm-e-mobo-c",
+   "camera": "rm-e",
    "date": "20200615",
    "n_frames": 81,
    "offset_min": -2400,
@@ -2838,7 +2838,7 @@
   },
   {
    "sequence": "20200618_FIRE_om-w-mobo-c",
-   "camera": "om-w-mobo-c",
+   "camera": "om-w",
    "date": "20200618",
    "n_frames": 81,
    "offset_min": -2400,
@@ -2850,7 +2850,7 @@
   },
   {
    "sequence": "20200705_FIRE_bm-w-mobo-c",
-   "camera": "bm-w-mobo-c",
+   "camera": "bm-w",
    "date": "20200705",
    "n_frames": 81,
    "offset_min": -2400,
@@ -2862,7 +2862,7 @@
   },
   {
    "sequence": "20200705_FIRE_wc-n-mobo-c",
-   "camera": "wc-n-mobo-c",
+   "camera": "wc-n",
    "date": "20200705",
    "n_frames": 81,
    "offset_min": -2400,
@@ -2874,7 +2874,7 @@
   },
   {
    "sequence": "20200709_Tripp_hp-n-mobo-c",
-   "camera": "hp-n-mobo-c",
+   "camera": "hp-n",
    "date": "20200709",
    "n_frames": 81,
    "offset_min": -2400,
@@ -2886,7 +2886,7 @@
   },
   {
    "sequence": "20200712_USSBonhommeRichard_sm-w-mobo-c",
-   "camera": "sm-w-mobo-c",
+   "camera": "sm-w",
    "date": "20200712",
    "n_frames": 81,
    "offset_min": -2400,
@@ -2898,7 +2898,7 @@
   },
   {
    "sequence": "20200727_Border11Fire_lp-s-mobo-c",
-   "camera": "lp-s-mobo-c",
+   "camera": "lp-s",
    "date": "20200727",
    "n_frames": 75,
    "offset_min": -2400,
@@ -2910,7 +2910,7 @@
   },
   {
    "sequence": "20200727_Border11Fire_lp-s-mobo-m",
-   "camera": "lp-s-mobo-m",
+   "camera": "lp-s",
    "date": "20200727",
    "n_frames": 75,
    "offset_min": -2400,
@@ -2922,7 +2922,7 @@
   },
   {
    "sequence": "20200727_Border11Fire_om-e-mobo-c",
-   "camera": "om-e-mobo-c",
+   "camera": "om-e",
    "date": "20200727",
    "n_frames": 75,
    "offset_min": -2400,
@@ -2934,7 +2934,7 @@
   },
   {
    "sequence": "20200727_Border11Fire_om-e-mobo-m",
-   "camera": "om-e-mobo-m",
+   "camera": "om-e",
    "date": "20200727",
    "n_frames": 75,
    "offset_min": -2400,
@@ -2946,7 +2946,7 @@
   },
   {
    "sequence": "20200806_BorderFire_lp-s-mobo-c",
-   "camera": "lp-s-mobo-c",
+   "camera": "lp-s",
    "date": "20200806",
    "n_frames": 81,
    "offset_min": -2400,
@@ -2958,7 +2958,7 @@
   },
   {
    "sequence": "20200806_BorderFire_om-e-mobo-c",
-   "camera": "om-e-mobo-c",
+   "camera": "om-e",
    "date": "20200806",
    "n_frames": 81,
    "offset_min": -2400,
@@ -2970,7 +2970,7 @@
   },
   {
    "sequence": "20200806_SpringsFire_lp-w-mobo-c",
-   "camera": "lp-w-mobo-c",
+   "camera": "lp-w",
    "date": "20200806",
    "n_frames": 62,
    "offset_min": -2400,
@@ -2982,7 +2982,7 @@
   },
   {
    "sequence": "20200806_SpringsFire_lp-w-mobo-m",
-   "camera": "lp-w-mobo-m",
+   "camera": "lp-w",
    "date": "20200806",
    "n_frames": 62,
    "offset_min": -2400,
@@ -2994,7 +2994,7 @@
   },
   {
    "sequence": "20200806_SpringsFire_om-n-mobo-c",
-   "camera": "om-n-mobo-c",
+   "camera": "om-n",
    "date": "20200806",
    "n_frames": 65,
    "offset_min": -2340,
@@ -3006,7 +3006,7 @@
   },
   {
    "sequence": "20200806_SpringsFire_om-n-mobo-m",
-   "camera": "om-n-mobo-m",
+   "camera": "om-n",
    "date": "20200806",
    "n_frames": 62,
    "offset_min": -2280,
@@ -3018,7 +3018,7 @@
   },
   {
    "sequence": "20200806_SpringsFire_sm-e-mobo-c",
-   "camera": "sm-e-mobo-c",
+   "camera": "sm-e",
    "date": "20200806",
    "n_frames": 65,
    "offset_min": -2342,
@@ -3030,7 +3030,7 @@
   },
   {
    "sequence": "20200806_SpringsFire_sm-e-mobo-m",
-   "camera": "sm-e-mobo-m",
+   "camera": "sm-e",
    "date": "20200806",
    "n_frames": 63,
    "offset_min": -2342,
@@ -3042,7 +3042,7 @@
   },
   {
    "sequence": "20200807_AppleFire-backfire-operation_hp-n-mobo-c",
-   "camera": "hp-n-mobo-c",
+   "camera": "hp-n",
    "date": "20200807",
    "n_frames": 81,
    "offset_min": -2400,
@@ -3054,7 +3054,7 @@
   },
   {
    "sequence": "20200808_OliveFire_wc-e-mobo-c",
-   "camera": "wc-e-mobo-c",
+   "camera": "wc-e",
    "date": "20200808",
    "n_frames": 74,
    "offset_min": -2400,
@@ -3066,7 +3066,7 @@
   },
   {
    "sequence": "20200812_LakeFire_dwpgm-n-mobo-c",
-   "camera": "dwpgm-n-mobo-c",
+   "camera": "dwpgm-n",
    "date": "20200812",
    "n_frames": 81,
    "offset_min": -2400,
@@ -3078,7 +3078,7 @@
   },
   {
    "sequence": "20200813_Ranch2Fire_marconi-n-mobo-c",
-   "camera": "marconi-n-mobo-c",
+   "camera": "marconi-n",
    "date": "20200813",
    "n_frames": 73,
    "offset_min": -2400,
@@ -3090,7 +3090,7 @@
   },
   {
    "sequence": "20200813_Ranch2Fire_sjh-n-mobo-c",
-   "camera": "sjh-n-mobo-c",
+   "camera": "sjh-n",
    "date": "20200813",
    "n_frames": 78,
    "offset_min": -2400,
@@ -3102,7 +3102,7 @@
   },
   {
    "sequence": "20200813_Ranch2Fire_wilson-e-mobo-c",
-   "camera": "wilson-e-mobo-c",
+   "camera": "wilson-e",
    "date": "20200813",
    "n_frames": 77,
    "offset_min": -2341,
@@ -3114,7 +3114,7 @@
   },
   {
    "sequence": "20200813_SkylineFire_sp-n-mobo-c",
-   "camera": "sp-n-mobo-c",
+   "camera": "sp-n",
    "date": "20200813",
    "n_frames": 75,
    "offset_min": -2400,
@@ -3126,7 +3126,7 @@
   },
   {
    "sequence": "20200813_VictoriaFire_lp-n-mobo-c",
-   "camera": "lp-n-mobo-c",
+   "camera": "lp-n",
    "date": "20200813",
    "n_frames": 70,
    "offset_min": -2400,
@@ -3138,7 +3138,7 @@
   },
   {
    "sequence": "20200822_BrattonFire_lp-e-mobo-c",
-   "camera": "lp-e-mobo-c",
+   "camera": "lp-e",
    "date": "20200822",
    "n_frames": 81,
    "offset_min": -2400,
@@ -3150,7 +3150,7 @@
   },
   {
    "sequence": "20200822_BrattonFire_lp-s-mobo-c",
-   "camera": "lp-s-mobo-c",
+   "camera": "lp-s",
    "date": "20200822",
    "n_frames": 81,
    "offset_min": -2400,
@@ -3162,7 +3162,7 @@
   },
   {
    "sequence": "20200822_SloaneFire_lp-n-mobo-c",
-   "camera": "lp-n-mobo-c",
+   "camera": "lp-n",
    "date": "20200822",
    "n_frames": 81,
    "offset_min": -2400,
@@ -3174,7 +3174,7 @@
   },
   {
    "sequence": "20200822_SloaneFire_lp-w-mobo-c",
-   "camera": "lp-w-mobo-c",
+   "camera": "lp-w",
    "date": "20200822",
    "n_frames": 81,
    "offset_min": -2400,
@@ -3186,7 +3186,7 @@
   },
   {
    "sequence": "20200823_OakFire_pi-e-mobo-c",
-   "camera": "pi-e-mobo-c",
+   "camera": "pi-e",
    "date": "20200823",
    "n_frames": 81,
    "offset_min": -2400,
@@ -3198,7 +3198,7 @@
   },
   {
    "sequence": "20200828_BorderFire_om-w-mobo-c",
-   "camera": "om-w-mobo-c",
+   "camera": "om-w",
    "date": "20200828",
    "n_frames": 80,
    "offset_min": -2360,
@@ -3210,7 +3210,7 @@
   },
   {
    "sequence": "20200828_BorderFire_sm-s-mobo-c",
-   "camera": "sm-s-mobo-c",
+   "camera": "sm-s",
    "date": "20200828",
    "n_frames": 81,
    "offset_min": -2400,
@@ -3222,7 +3222,7 @@
   },
   {
    "sequence": "20200829_inside-Mexico_cp-s-mobo-c",
-   "camera": "cp-s-mobo-c",
+   "camera": "cp-s",
    "date": "20200829",
    "n_frames": 81,
    "offset_min": -2400,
@@ -3234,7 +3234,7 @@
   },
   {
    "sequence": "20200829_inside-Mexico_mlo-s-mobo-c",
-   "camera": "mlo-s-mobo-c",
+   "camera": "mlo-s",
    "date": "20200829",
    "n_frames": 81,
    "offset_min": -2400,
@@ -3246,7 +3246,7 @@
   },
   {
    "sequence": "20200829_inside-Mexico_om-e-mobo-c",
-   "camera": "om-e-mobo-c",
+   "camera": "om-e",
    "date": "20200829",
    "n_frames": 81,
    "offset_min": -2400,
@@ -3258,7 +3258,7 @@
   },
   {
    "sequence": "20200829_inside-Mexico_pi-s-mobo-c",
-   "camera": "pi-s-mobo-c",
+   "camera": "pi-s",
    "date": "20200829",
    "n_frames": 81,
    "offset_min": -2400,
@@ -3270,7 +3270,7 @@
   },
   {
    "sequence": "20200905_ValleyFire_lp-n-mobo-c",
-   "camera": "lp-n-mobo-c",
+   "camera": "lp-n",
    "date": "20200905",
    "n_frames": 73,
    "offset_min": -2400,
@@ -3282,7 +3282,7 @@
   },
   {
    "sequence": "20200905_ValleyFire_pi-w-mobo-c",
-   "camera": "pi-w-mobo-c",
+   "camera": "pi-w",
    "date": "20200905",
    "n_frames": 75,
    "offset_min": -2400,
@@ -3294,7 +3294,7 @@
   },
   {
    "sequence": "20200905_ValleyFire_sm-e-mobo-c",
-   "camera": "sm-e-mobo-c",
+   "camera": "sm-e",
    "date": "20200905",
    "n_frames": 71,
    "offset_min": -2400,
@@ -3306,7 +3306,7 @@
   },
   {
    "sequence": "20200906-BobcatFire-wilson-e-mobo-c",
-   "camera": "20200906-BobcatFire-wilson-e-mobo-c",
+   "camera": "wilson-e",
    "date": "20200906",
    "n_frames": 81,
    "offset_min": -2400,
@@ -3318,7 +3318,7 @@
   },
   {
    "sequence": "20200911_FIRE_lp-e-mobo-c",
-   "camera": "lp-e-mobo-c",
+   "camera": "lp-e",
    "date": "20200911",
    "n_frames": 81,
    "offset_min": -2400,
@@ -3330,7 +3330,7 @@
   },
   {
    "sequence": "20200911_FIRE_mlo-s-mobo-c",
-   "camera": "mlo-s-mobo-c",
+   "camera": "mlo-s",
    "date": "20200911",
    "n_frames": 81,
    "offset_min": -2400,
@@ -3342,7 +3342,7 @@
   },
   {
    "sequence": "20200911_FIRE_pi-s-mobo-c",
-   "camera": "pi-s-mobo-c",
+   "camera": "pi-s",
    "date": "20200911",
    "n_frames": 81,
    "offset_min": -2400,
@@ -3354,7 +3354,7 @@
   },
   {
    "sequence": "20200930_BoundaryFire_wc-e-mobo-c",
-   "camera": "wc-e-mobo-c",
+   "camera": "wc-e",
    "date": "20200930",
    "n_frames": 81,
    "offset_min": -2400,
@@ -3366,7 +3366,7 @@
   },
   {
    "sequence": "20200930_DeLuzFire_rm-w-mobo-c",
-   "camera": "rm-w-mobo-c",
+   "camera": "rm-w",
    "date": "20200930",
    "n_frames": 61,
    "offset_min": -1200,
@@ -3378,7 +3378,7 @@
   },
   {
    "sequence": "20200930_inMexico_lp-s-mobo-c",
-   "camera": "lp-s-mobo-c",
+   "camera": "lp-s",
    "date": "20200930",
    "n_frames": 81,
    "offset_min": -2400,
@@ -3390,7 +3390,7 @@
   },
   {
    "sequence": "20200930_inMexico_om-e-mobo-c",
-   "camera": "om-e-mobo-c",
+   "camera": "om-e",
    "date": "20200930",
    "n_frames": 81,
    "offset_min": -2400,
@@ -3402,7 +3402,7 @@
   },
   {
    "sequence": "20201003_structurefire_bh-w-mobo-c",
-   "camera": "bh-w-mobo-c",
+   "camera": "bh-w",
    "date": "20201003",
    "n_frames": 80,
    "offset_min": -2400,
@@ -3414,7 +3414,7 @@
   },
   {
    "sequence": "20201003_structurefire_bm-w-mobo-c",
-   "camera": "bm-w-mobo-c",
+   "camera": "bm-w",
    "date": "20201003",
    "n_frames": 74,
    "offset_min": -2400,
@@ -3426,7 +3426,7 @@
   },
   {
    "sequence": "20201013_FIRE_cp-s-mobo-c",
-   "camera": "cp-s-mobo-c",
+   "camera": "cp-s",
    "date": "20201013",
    "n_frames": 79,
    "offset_min": -2400,
@@ -3438,7 +3438,7 @@
   },
   {
    "sequence": "20201105_Roundfire_lp-s-mobo-c",
-   "camera": "lp-s-mobo-c",
+   "camera": "lp-s",
    "date": "20201105",
    "n_frames": 80,
    "offset_min": -2400,
@@ -3450,7 +3450,7 @@
   },
   {
    "sequence": "20201105_Roundfire_om-e-mobo-c",
-   "camera": "om-e-mobo-c",
+   "camera": "om-e",
    "date": "20201105",
    "n_frames": 81,
    "offset_min": -2400,
@@ -3462,7 +3462,7 @@
   },
   {
    "sequence": "20201105_Roundfire_pi-s-mobo-c",
-   "camera": "pi-s-mobo-c",
+   "camera": "pi-s",
    "date": "20201105",
    "n_frames": 81,
    "offset_min": -2400,
@@ -3474,7 +3474,7 @@
   },
   {
    "sequence": "20201127_Hawkfire_pi-w-mobo-c",
-   "camera": "pi-w-mobo-c",
+   "camera": "pi-w",
    "date": "20201127",
    "n_frames": 81,
    "offset_min": -2400,
@@ -3486,7 +3486,7 @@
   },
   {
    "sequence": "20201202_BondFire-nightime_sp-w-mobo-c",
-   "camera": "sp-w-mobo-c",
+   "camera": "sp-w",
    "date": "20201202",
    "n_frames": 75,
    "offset_min": -2400,
@@ -3498,7 +3498,7 @@
   },
   {
    "sequence": "20201202_WillowFire-nightime-near-CDF-HQ_lp-w-mobo-c",
-   "camera": "lp-w-mobo-c",
+   "camera": "lp-w",
    "date": "20201202",
    "n_frames": 73,
    "offset_min": -2344,
@@ -3510,7 +3510,7 @@
   },
   {
    "sequence": "20201202_WillowFire-nightime-near-CDF-HQ_om-n-mobo-c",
-   "camera": "om-n-mobo-c",
+   "camera": "om-n",
    "date": "20201202",
    "n_frames": 77,
    "offset_min": -2400,
@@ -3522,7 +3522,7 @@
   },
   {
    "sequence": "20201202_WillowFire-nightime-near-CDF-HQ_sm-n-mobo-c",
-   "camera": "sm-n-mobo-c",
+   "camera": "sm-n",
    "date": "20201202",
    "n_frames": 77,
    "offset_min": -2400,
@@ -3534,7 +3534,7 @@
   },
   {
    "sequence": "20201205_typical-range-fire_sclm-e-mobo-c",
-   "camera": "sclm-e-mobo-c",
+   "camera": "sclm-e",
    "date": "20201205",
    "n_frames": 81,
    "offset_min": -2400,
@@ -3546,7 +3546,7 @@
   },
   {
    "sequence": "20201206_JEEP-ON-FIRE_om-w-mobo-c",
-   "camera": "om-w-mobo-c",
+   "camera": "om-w",
    "date": "20201206",
    "n_frames": 70,
    "offset_min": -2398,
@@ -3558,7 +3558,7 @@
   },
   {
    "sequence": "20201207_La_bh-s-mobo-c",
-   "camera": "bh-s-mobo-c",
+   "camera": "bh-s",
    "date": "20201207",
    "n_frames": 81,
    "offset_min": -2400,
@@ -3570,7 +3570,7 @@
   },
   {
    "sequence": "20201208_FIRE_om-s-mobo-c",
-   "camera": "om-s-mobo-c",
+   "camera": "om-s",
    "date": "20201208",
    "n_frames": 80,
    "offset_min": -2400,
@@ -3582,7 +3582,7 @@
   },
   {
    "sequence": "20201216_ChaparralFire_lp-w-mobo-c",
-   "camera": "lp-w-mobo-c",
+   "camera": "lp-w",
    "date": "20201216",
    "n_frames": 81,
    "offset_min": -2400,
@@ -3594,7 +3594,7 @@
   },
   {
    "sequence": "20201216_ChaparralFire_om-n-mobo-c",
-   "camera": "om-n-mobo-c",
+   "camera": "om-n",
    "date": "20201216",
    "n_frames": 81,
    "offset_min": -2400,
@@ -3606,7 +3606,7 @@
   },
   {
    "sequence": "20201216_ChaparralFire_pi-w-mobo-c",
-   "camera": "pi-w-mobo-c",
+   "camera": "pi-w",
    "date": "20201216",
    "n_frames": 81,
    "offset_min": -2400,
@@ -3618,7 +3618,7 @@
   },
   {
    "sequence": "20201216_ChaparralFire_sm-n-mobo-c",
-   "camera": "sm-n-mobo-c",
+   "camera": "sm-n",
    "date": "20201216",
    "n_frames": 81,
    "offset_min": -2400,
@@ -3630,7 +3630,7 @@
   },
   {
    "sequence": "20201223_Creekfire_bh-w-mobo-c",
-   "camera": "bh-w-mobo-c",
+   "camera": "bh-w",
    "date": "20201223",
    "n_frames": 81,
    "offset_min": -2400,
@@ -3642,7 +3642,7 @@
   },
   {
    "sequence": "20210107_Miguelfire_om-w-mobo-c",
-   "camera": "om-w-mobo-c",
+   "camera": "om-w",
    "date": "20210107",
    "n_frames": 80,
    "offset_min": -2400,
@@ -3654,7 +3654,7 @@
   },
   {
    "sequence": "20210110_Borderfire_lp-s-mobo-c",
-   "camera": "lp-s-mobo-c",
+   "camera": "lp-s",
    "date": "20210110",
    "n_frames": 80,
    "offset_min": -2341,
@@ -3666,7 +3666,7 @@
   },
   {
    "sequence": "20210113_Borderfire_mlo-s-mobo-c",
-   "camera": "mlo-s-mobo-c",
+   "camera": "mlo-s",
    "date": "20210113",
    "n_frames": 81,
    "offset_min": -2400,
@@ -3678,7 +3678,7 @@
   },
   {
    "sequence": "20210113_Borderfire_pi-s-mobo-c",
-   "camera": "pi-s-mobo-c",
+   "camera": "pi-s",
    "date": "20210113",
    "n_frames": 81,
    "offset_min": -2400,
@@ -3690,7 +3690,7 @@
   },
   {
    "sequence": "20210115_Bonitafire_tp-w-mobo-c",
-   "camera": "tp-w-mobo-c",
+   "camera": "tp-w",
    "date": "20210115",
    "n_frames": 71,
    "offset_min": -2341,
@@ -3702,7 +3702,7 @@
   },
   {
    "sequence": "20210204_FIRE_tp-s-mobo-c",
-   "camera": "tp-s-mobo-c",
+   "camera": "tp-s",
    "date": "20210204",
    "n_frames": 81,
    "offset_min": -2400,
@@ -3714,7 +3714,7 @@
   },
   {
    "sequence": "20210209_FIRE_hp-e-mobo-c",
-   "camera": "hp-e-mobo-c",
+   "camera": "hp-e",
    "date": "20210209",
    "n_frames": 78,
    "offset_min": -2400,
@@ -3726,7 +3726,7 @@
   },
   {
    "sequence": "20210209_FIRE_tp-w-mobo-c",
-   "camera": "tp-w-mobo-c",
+   "camera": "tp-w",
    "date": "20210209",
    "n_frames": 77,
    "offset_min": -2400,
@@ -3738,7 +3738,7 @@
   },
   {
    "sequence": "20210302_FIRE_lp-e-mobo-c",
-   "camera": "lp-e-mobo-c",
+   "camera": "lp-e",
    "date": "20210302",
    "n_frames": 81,
    "offset_min": -2400,
@@ -3750,7 +3750,7 @@
   },
   {
    "sequence": "20210302_FIRE_lp-e-mobo-m",
-   "camera": "lp-e-mobo-m",
+   "camera": "lp-e",
    "date": "20210302",
    "n_frames": 81,
    "offset_min": -2400,
@@ -3762,7 +3762,7 @@
   },
   {
    "sequence": "20210319_FIRE_om-n-mobo-c",
-   "camera": "om-n-mobo-c",
+   "camera": "om-n",
    "date": "20210319",
    "n_frames": 81,
    "offset_min": -2400,
@@ -3774,7 +3774,7 @@
   },
   {
    "sequence": "20210711_FIRE_wc-e-mobo-c",
-   "camera": "wc-e-mobo-c",
+   "camera": "wc-e",
    "date": "20210711",
    "n_frames": 81,
    "offset_min": -2400,
@@ -3786,7 +3786,7 @@
   },
   {
    "sequence": "20210810-Lyonsfire-housefire-lp-n-mobo-c",
-   "camera": "20210810-Lyonsfire-housefire-lp-n-mobo-c",
+   "camera": "lp-n",
    "date": "20210810",
    "n_frames": 63,
    "offset_min": -2400,
@@ -3798,7 +3798,7 @@
   },
   {
    "sequence": "20220210-EmeraldFire-marconi-w-mobo-c",
-   "camera": "20220210-EmeraldFire-marconi-w-mobo-c",
+   "camera": "marconi-w",
    "date": "20220210",
    "n_frames": 81,
    "offset_min": -2400,
@@ -3810,7 +3810,7 @@
   },
   {
    "sequence": "20220210-EmeraldFire-signal-s-mobo-c",
-   "camera": "20220210-EmeraldFire-signal-s-mobo-c",
+   "camera": "signal-s",
    "date": "20220210",
    "n_frames": 81,
    "offset_min": -2400,
@@ -3822,7 +3822,7 @@
   },
   {
    "sequence": "20220210-EmeraldFire-stgo-w-mobo-c",
-   "camera": "20220210-EmeraldFire-stgo-w-mobo-c",
+   "camera": "stgo-w",
    "date": "20220210",
    "n_frames": 81,
    "offset_min": -2400,
@@ -3834,7 +3834,7 @@
   },
   {
    "sequence": "20220214-PrescribedFire-pi-n-mobo-c",
-   "camera": "20220214-PrescribedFire-pi-n-mobo-c",
+   "camera": "pi-n",
    "date": "20220214",
    "n_frames": 81,
    "offset_min": -2400,
@@ -3846,7 +3846,7 @@
   },
   {
    "sequence": "20220302-Jimfire-0921-stgo-e-mobo-c",
-   "camera": "20220302-Jimfire-0921-stgo-e-mobo-c",
+   "camera": "stgo-e",
    "date": "20220302",
    "n_frames": 80,
    "offset_min": -2344,
@@ -3858,7 +3858,7 @@
   },
   {
    "sequence": "20220302-Jimfire-0921-stgo-s-mobo-c",
-   "camera": "20220302-Jimfire-0921-stgo-s-mobo-c",
+   "camera": "stgo-s",
    "date": "20220302",
    "n_frames": 80,
    "offset_min": -2396,
@@ -3870,7 +3870,7 @@
   },
   {
    "sequence": "20220302-Jimfire-1101-stgo-e-mobo-c",
-   "camera": "20220302-Jimfire-1101-stgo-e-mobo-c",
+   "camera": "stgo-e",
    "date": "20220302",
    "n_frames": 80,
    "offset_min": -2344,
@@ -3882,7 +3882,7 @@
   },
   {
    "sequence": "20220302-Jimfire-1101-stgo-s-mobo-c",
-   "camera": "20220302-Jimfire-1101-stgo-s-mobo-c",
+   "camera": "stgo-s",
    "date": "20220302",
    "n_frames": 80,
    "offset_min": -2396,
@@ -3894,7 +3894,7 @@
   },
   {
    "sequence": "20220405-fire-in-Fallbrook-rm-s-mobo-c",
-   "camera": "20220405-fire-in-Fallbrook-rm-s-mobo-c",
+   "camera": "rm-s",
    "date": "20220405",
    "n_frames": 80,
    "offset_min": -2400,
@@ -3906,7 +3906,7 @@
   },
   {
    "sequence": "20220405-fire-in-Fallbrook-rm-s-mobo-m",
-   "camera": "20220405-fire-in-Fallbrook-rm-s-mobo-m",
+   "camera": "rm-s",
    "date": "20220405",
    "n_frames": 81,
    "offset_min": -2400,
@@ -3918,7 +3918,7 @@
   },
   {
    "sequence": "20220622-HighlandFire-wc-n-mobo-c",
-   "camera": "20220622-HighlandFire-wc-n-mobo-c",
+   "camera": "wc-n",
    "date": "20220622",
    "n_frames": 80,
    "offset_min": -2397,
@@ -3930,7 +3930,7 @@
   },
   {
    "sequence": "20220622-HighlandFire-wc-n-mobo-m",
-   "camera": "20220622-HighlandFire-wc-n-mobo-m",
+   "camera": "wc-n",
    "date": "20220622",
    "n_frames": 81,
    "offset_min": -2398,
@@ -3942,7 +3942,7 @@
   },
   {
    "sequence": "20220713-Lonestarfire-om-w-mobo-c",
-   "camera": "20220713-Lonestarfire-om-w-mobo-c",
+   "camera": "om-w",
    "date": "20220713",
    "n_frames": 71,
    "offset_min": -1800,
@@ -3954,7 +3954,7 @@
   },
   {
    "sequence": "20220727-Casnerfire-bm-s-mobo-c",
-   "camera": "20220727-Casnerfire-bm-s-mobo-c",
+   "camera": "bm-s",
    "date": "20220727",
    "n_frames": 81,
    "offset_min": -2400,
@@ -3966,7 +3966,7 @@
   },
   {
    "sequence": "20220831-Border32fire-pi-s-mobo-c",
-   "camera": "20220831-Border32fire-pi-s-mobo-c",
+   "camera": "pi-s",
    "date": "20220831",
    "n_frames": 64,
    "offset_min": -2399,
@@ -3978,7 +3978,7 @@
   },
   {
    "sequence": "20220831-Border32fire-pi-s-mobo-m",
-   "camera": "20220831-Border32fire-pi-s-mobo-m",
+   "camera": "pi-s",
    "date": "20220831",
    "n_frames": 65,
    "offset_min": -2398,
@@ -3990,7 +3990,7 @@
   },
   {
    "sequence": "20220905-FairviewFire-bh-n-mobo-c",
-   "camera": "20220905-FairviewFire-bh-n-mobo-c",
+   "camera": "bh-n",
    "date": "20220905",
    "n_frames": 80,
    "offset_min": -2340,
@@ -4002,7 +4002,7 @@
   },
   {
    "sequence": "20220905-FairviewFire-smer-tcs3-mobo-c",
-   "camera": "20220905-FairviewFire-smer-tcs3-mobo-c",
+   "camera": "smer-tcs3",
    "date": "20220905",
    "n_frames": 81,
    "offset_min": -2400,
@@ -4014,7 +4014,7 @@
   },
   {
    "sequence": "20220905-FairviewFire-smer-tcs3-mobo-m",
-   "camera": "20220905-FairviewFire-smer-tcs3-mobo-m",
+   "camera": "smer-tcs3",
    "date": "20220905",
    "n_frames": 81,
    "offset_min": -2400,
@@ -4026,7 +4026,7 @@
   },
   {
    "sequence": "20220905-FairviewFire-stgo-e-mobo-c",
-   "camera": "20220905-FairviewFire-stgo-e-mobo-c",
+   "camera": "stgo-e",
    "date": "20220905",
    "n_frames": 80,
    "offset_min": -2349,
@@ -4038,7 +4038,7 @@
   },
   {
    "sequence": "20220905-FairviewFire-tp-w-mobo-c",
-   "camera": "20220905-FairviewFire-tp-w-mobo-c",
+   "camera": "tp-w",
    "date": "20220905",
    "n_frames": 80,
    "offset_min": -2391,
@@ -4050,7 +4050,7 @@
   },
   {
    "sequence": "20221116-Willowfire-om-n-mobo-c",
-   "camera": "20221116-Willowfire-om-n-mobo-c",
+   "camera": "om-n",
    "date": "20221116",
    "n_frames": 80,
    "offset_min": -2398,
@@ -4062,7 +4062,7 @@
   },
   {
    "sequence": "20221116-Willowfire-sm-n-mobo-c",
-   "camera": "20221116-Willowfire-sm-n-mobo-c",
+   "camera": "sm-n",
    "date": "20221116",
    "n_frames": 80,
    "offset_min": -2400,
@@ -4074,7 +4074,7 @@
   },
   {
    "sequence": "20230128-Cardboard-Fire-om-w-mobo-c",
-   "camera": "20230128-Cardboard-Fire-om-w-mobo-c",
+   "camera": "om-w",
    "date": "20230128",
    "n_frames": 81,
    "offset_min": -2400,
@@ -4086,7 +4086,7 @@
   },
   {
    "sequence": "20230406-FireInMexico-om-s-mobo-c",
-   "camera": "20230406-FireInMexico-om-s-mobo-c",
+   "camera": "om-s",
    "date": "20230406",
    "n_frames": 80,
    "offset_min": -2399,
@@ -4098,7 +4098,7 @@
   },
   {
    "sequence": "20230709-FIRE-lp-n-mobo-c",
-   "camera": "20230709-FIRE-lp-n-mobo-c",
+   "camera": "lp-n",
    "date": "20230709",
    "n_frames": 80,
    "offset_min": -2340,
@@ -4110,7 +4110,7 @@
   },
   {
    "sequence": "20230712-FIRE-pi-s-mobo-c",
-   "camera": "20230712-FIRE-pi-s-mobo-c",
+   "camera": "pi-s",
    "date": "20230712",
    "n_frames": 80,
    "offset_min": -2343,
@@ -4122,7 +4122,7 @@
   },
   {
    "sequence": "20230712-FireInMexico-om-e-mobo-c",
-   "camera": "20230712-FireInMexico-om-e-mobo-c",
+   "camera": "om-e",
    "date": "20230712",
    "n_frames": 81,
    "offset_min": -2400,
@@ -4134,7 +4134,7 @@
   },
   {
    "sequence": "20230716-FIRE-bh-w-mobo-c",
-   "camera": "20230716-FIRE-bh-w-mobo-c",
+   "camera": "bh-w",
    "date": "20230716",
    "n_frames": 80,
    "offset_min": -2341,
@@ -4146,7 +4146,7 @@
   },
   {
    "sequence": "20230718.131911-FIRE-bh-w-mobo-c",
-   "camera": "20230718.131911-FIRE-bh-w-mobo-c",
+   "camera": "bh-w",
    "date": "20230718",
    "n_frames": 76,
    "offset_min": -2399,
@@ -4158,7 +4158,7 @@
   },
   {
    "sequence": "20230718.134211-FIRE-bh-w-mobo-c",
-   "camera": "20230718.134211-FIRE-bh-w-mobo-c",
+   "camera": "bh-w",
    "date": "20230718",
    "n_frames": 74,
    "offset_min": -2400,
@@ -4170,7 +4170,7 @@
   },
   {
    "sequence": "20230725.143718-FIRE-sm-n-mobo-c",
-   "camera": "20230725.143718-FIRE-sm-n-mobo-c",
+   "camera": "sm-n",
    "date": "20230725",
    "n_frames": 80,
    "offset_min": -2400,
@@ -4182,7 +4182,7 @@
   },
   {
    "sequence": "20230726.153347-FIRE-mg-s-mobo-c",
-   "camera": "20230726.153347-FIRE-mg-s-mobo-c",
+   "camera": "mg-s",
    "date": "20230726",
    "n_frames": 80,
    "offset_min": -2399,
@@ -4194,7 +4194,7 @@
   },
   {
    "sequence": "20230727.144836-BonnyFire-hp-e-mobo-c",
-   "camera": "20230727.144836-BonnyFire-hp-e-mobo-c",
+   "camera": "hp-e",
    "date": "20230727",
    "n_frames": 80,
    "offset_min": -2340,
@@ -4206,7 +4206,7 @@
   },
   {
    "sequence": "20230727.144837-BonnyFire-hp-n-mobo-c",
-   "camera": "20230727.144837-BonnyFire-hp-n-mobo-c",
+   "camera": "hp-n",
    "date": "20230727",
    "n_frames": 80,
    "offset_min": -2340,
@@ -4218,7 +4218,7 @@
   },
   {
    "sequence": "20230806.161759-PassFire-ws-n-mobo-c",
-   "camera": "20230806.161759-PassFire-ws-n-mobo-c",
+   "camera": "ws-n",
    "date": "20230806",
    "n_frames": 81,
    "offset_min": -2400,
@@ -4230,7 +4230,7 @@
   },
   {
    "sequence": "20230809.111619-BunnieFire-bm-s-mobo-c",
-   "camera": "20230809.111619-BunnieFire-bm-s-mobo-c",
+   "camera": "bm-s",
    "date": "20230809",
    "n_frames": 80,
    "offset_min": -2400,
@@ -4242,7 +4242,7 @@
   },
   {
    "sequence": "20230809.111733-BunnieFire-cp-w-mobo-c",
-   "camera": "20230809.111733-BunnieFire-cp-w-mobo-c",
+   "camera": "cp-w",
    "date": "20230809",
    "n_frames": 81,
    "offset_min": -2400,
@@ -4254,7 +4254,7 @@
   },
   {
    "sequence": "20230809.111832-BunnieFire-cp-w-mobo-c",
-   "camera": "20230809.111832-BunnieFire-cp-w-mobo-c",
+   "camera": "cp-w",
    "date": "20230809",
    "n_frames": 80,
    "offset_min": -2400,
@@ -4266,7 +4266,7 @@
   },
   {
    "sequence": "20230817.120602-CoyoteFire-pi-s-mobo-c",
-   "camera": "20230817.120602-CoyoteFire-pi-s-mobo-c",
+   "camera": "pi-s",
    "date": "20230817",
    "n_frames": 80,
    "offset_min": -2342,
@@ -4278,7 +4278,7 @@
   },
   {
    "sequence": "20230817.120739-CoyoteFire-lp-e-mobo-c",
-   "camera": "20230817.120739-CoyoteFire-lp-e-mobo-c",
+   "camera": "lp-e",
    "date": "20230817",
    "n_frames": 80,
    "offset_min": -2399,
@@ -4290,7 +4290,7 @@
   },
   {
    "sequence": "20231003.210106-Fallbrook_RV-rm-s-mobo-m",
-   "camera": "20231003.210106-Fallbrook_RV-rm-s-mobo-m",
+   "camera": "rm-s",
    "date": "20231003",
    "n_frames": 80,
    "offset_min": -2400,
@@ -4302,7 +4302,7 @@
   },
   {
    "sequence": "20231003.210207-Fallbrook_RV-rm-s-mobo-c",
-   "camera": "20231003.210207-Fallbrook_RV-rm-s-mobo-c",
+   "camera": "rm-s",
    "date": "20231003",
    "n_frames": 80,
    "offset_min": -2342,
@@ -4314,7 +4314,7 @@
   },
   {
    "sequence": "20231026.103052-prescribed-vo-w-mobo-c",
-   "camera": "20231026.103052-prescribed-vo-w-mobo-c",
+   "camera": "vo-w",
    "date": "20231026",
    "n_frames": 80,
    "offset_min": -2343,
@@ -4326,7 +4326,7 @@
   },
   {
    "sequence": "20231026.103121-prescribed-bm-s-mobo-c",
-   "camera": "20231026.103121-prescribed-bm-s-mobo-c",
+   "camera": "bm-s",
    "date": "20231026",
    "n_frames": 81,
    "offset_min": -2400,
@@ -4338,7 +4338,7 @@
   },
   {
    "sequence": "20231026.103933-prescribed-cp-w-mobo-c",
-   "camera": "20231026.103933-prescribed-cp-w-mobo-c",
+   "camera": "cp-w",
    "date": "20231026",
    "n_frames": 80,
    "offset_min": -2399,
@@ -4350,7 +4350,7 @@
   },
   {
    "sequence": "20231026.104748-prescribed-mg-s-mobo-c",
-   "camera": "20231026.104748-prescribed-mg-s-mobo-c",
+   "camera": "mg-s",
    "date": "20231026",
    "n_frames": 81,
    "offset_min": -2399,
@@ -4362,7 +4362,7 @@
   },
   {
    "sequence": "20231027.095419-prescribed-bm-s-mobo-c",
-   "camera": "20231027.095419-prescribed-bm-s-mobo-c",
+   "camera": "bm-s",
    "date": "20231027",
    "n_frames": 81,
    "offset_min": -2400,
@@ -4374,7 +4374,7 @@
   },
   {
    "sequence": "20231027.095451-prescribed-vo-w-mobo-c",
-   "camera": "20231027.095451-prescribed-vo-w-mobo-c",
+   "camera": "vo-w",
    "date": "20231027",
    "n_frames": 81,
    "offset_min": -2400,
@@ -4386,7 +4386,7 @@
   },
   {
    "sequence": "20231027.095514-prescribed-bi-s-mobo-c",
-   "camera": "20231027.095514-prescribed-bi-s-mobo-c",
+   "camera": "bi-s",
    "date": "20231027",
    "n_frames": 81,
    "offset_min": -2400,
@@ -4398,7 +4398,7 @@
   },
   {
    "sequence": "20231027.095548-prescribed-mg-s-mobo-c",
-   "camera": "20231027.095548-prescribed-mg-s-mobo-c",
+   "camera": "mg-s",
    "date": "20231027",
    "n_frames": 81,
    "offset_min": -2400,
@@ -4410,7 +4410,7 @@
   },
   {
    "sequence": "20231027.145511-FIRE-bh-s-mobo-c",
-   "camera": "20231027.145511-FIRE-bh-s-mobo-c",
+   "camera": "bh-s",
    "date": "20231027",
    "n_frames": 80,
    "offset_min": -2400,
@@ -4422,7 +4422,7 @@
   },
   {
    "sequence": "20231030.123437-HighlandFire-hp-n-mobo-c",
-   "camera": "20231030.123437-HighlandFire-hp-n-mobo-c",
+   "camera": "hp-n",
    "date": "20231030",
    "n_frames": 81,
    "offset_min": -2400,
@@ -4434,7 +4434,7 @@
   },
   {
    "sequence": "20231108.221213-AmagoFire-bi-s-mobo-c",
-   "camera": "20231108.221213-AmagoFire-bi-s-mobo-c",
+   "camera": "bi-s",
    "date": "20231108",
    "n_frames": 81,
    "offset_min": -2399,
@@ -4446,7 +4446,7 @@
   },
   {
    "sequence": "20231108.221213-AmagoFire-bi-s-mobo-m",
-   "camera": "20231108.221213-AmagoFire-bi-s-mobo-m",
+   "camera": "bi-s",
    "date": "20231108",
    "n_frames": 81,
    "offset_min": -2399,
@@ -4458,7 +4458,7 @@
   },
   {
    "sequence": "20231110.112257-Border36Fire-om-w-mobo-c",
-   "camera": "20231110.112257-Border36Fire-om-w-mobo-c",
+   "camera": "om-w",
    "date": "20231110",
    "n_frames": 79,
    "offset_min": -2400,
@@ -4470,7 +4470,7 @@
   },
   {
    "sequence": "20231110.112257-Border36Fire-om-w-mobo-m",
-   "camera": "20231110.112257-Border36Fire-om-w-mobo-m",
+   "camera": "om-w",
    "date": "20231110",
    "n_frames": 78,
    "offset_min": -2399,
@@ -4482,7 +4482,7 @@
   },
   {
    "sequence": "20231114.093653-prescribed-mlo-w-mobo-c",
-   "camera": "20231114.093653-prescribed-mlo-w-mobo-c",
+   "camera": "mlo-w",
    "date": "20231114",
    "n_frames": 81,
    "offset_min": -2400,
@@ -4494,7 +4494,7 @@
   },
   {
    "sequence": "20231123.134319-SageFire-sm-e-mobo-c",
-   "camera": "20231123.134319-SageFire-sm-e-mobo-c",
+   "camera": "sm-e",
    "date": "20231123",
    "n_frames": 80,
    "offset_min": -2339,
@@ -4506,7 +4506,7 @@
   },
   {
    "sequence": "20240130.091751-FIRE-wilson-e-mobo-c",
-   "camera": "20240130.091751-FIRE-wilson-e-mobo-c",
+   "camera": "wilson-e",
    "date": "20240130",
    "n_frames": 78,
    "offset_min": -2399,
@@ -4518,7 +4518,7 @@
   },
   {
    "sequence": "20240131.113006-FIRE-rm-s-mobo-c",
-   "camera": "20240131.113006-FIRE-rm-s-mobo-c",
+   "camera": "rm-s",
    "date": "20240131",
    "n_frames": 80,
    "offset_min": -2399,
@@ -4530,7 +4530,7 @@
   },
   {
    "sequence": "20240201.061849-FIRE-ml-s-mobo-c",
-   "camera": "20240201.061849-FIRE-ml-s-mobo-c",
+   "camera": "ml-s",
    "date": "20240201",
    "n_frames": 80,
    "offset_min": -2399,
@@ -4542,7 +4542,7 @@
   },
   {
    "sequence": "20240201.062350-FIRE-ml-w-mobo-c",
-   "camera": "20240201.062350-FIRE-ml-w-mobo-c",
+   "camera": "ml-w",
    "date": "20240201",
    "n_frames": 62,
    "offset_min": -2399,
@@ -4554,7 +4554,7 @@
   },
   {
    "sequence": "20240201.064352-FIRE-mlo-n-mobo-c",
-   "camera": "20240201.064352-FIRE-mlo-n-mobo-c",
+   "camera": "mlo-n",
    "date": "20240201",
    "n_frames": 80,
    "offset_min": -2340,
@@ -4566,7 +4566,7 @@
   },
   {
    "sequence": "20240512.193835-FIRE-hp-n-mobo-c",
-   "camera": "20240512.193835-FIRE-hp-n-mobo-c",
+   "camera": "hp-n",
    "date": "20240512",
    "n_frames": 81,
    "offset_min": -2400,
@@ -4578,7 +4578,7 @@
   },
   {
    "sequence": "20240514.123936-FIRE-hp-n-mobo-c",
-   "camera": "20240514.123936-FIRE-hp-n-mobo-c",
+   "camera": "hp-n",
    "date": "20240514",
    "n_frames": 81,
    "offset_min": -2400,
@@ -4590,7 +4590,7 @@
   },
   {
    "sequence": "20240515.100834-prescribedFIRE-hp-e-mobo-c",
-   "camera": "20240515.100834-prescribedFIRE-hp-e-mobo-c",
+   "camera": "hp-e",
    "date": "20240515",
    "n_frames": 78,
    "offset_min": -2400,
@@ -4602,7 +4602,7 @@
   },
   {
    "sequence": "20240608_AquaductFire_sdsc-e-mobo-c",
-   "camera": "sdsc-e-mobo-c",
+   "camera": "sdsc-e",
    "date": "20240608",
    "n_frames": 80,
    "offset_min": -2341,
@@ -4614,7 +4614,7 @@
   },
   {
    "sequence": "20240616_BuckmanFire_pi-s-mobo-c",
-   "camera": "pi-s-mobo-c",
+   "camera": "pi-s",
    "date": "20240616",
    "n_frames": 81,
    "offset_min": -2400,
@@ -4626,7 +4626,7 @@
   },
   {
    "sequence": "20240622_Border58Fire_om-w-mobo-c",
-   "camera": "om-w-mobo-c",
+   "camera": "om-w",
    "date": "20240622",
    "n_frames": 81,
    "offset_min": -2400,
@@ -4638,7 +4638,7 @@
   },
   {
    "sequence": "20240625_DelMarFire_tdlln-n-mobo-c",
-   "camera": "tdlln-n-mobo-c",
+   "camera": "tdlln-n",
    "date": "20240625",
    "n_frames": 80,
    "offset_min": -2340,
@@ -4650,7 +4650,7 @@
   },
   {
    "sequence": "20240625_OtayFire_om-s-mobo-c",
-   "camera": "om-s-mobo-c",
+   "camera": "om-s",
    "date": "20240625",
    "n_frames": 81,
    "offset_min": -2400,
@@ -4662,7 +4662,7 @@
   },
   {
    "sequence": "20240701_Kitchenfire_lp-e-mobo-c",
-   "camera": "lp-e-mobo-c",
+   "camera": "lp-e",
    "date": "20240701",
    "n_frames": 81,
    "offset_min": -2400,
@@ -4674,7 +4674,7 @@
   },
   {
    "sequence": "20240701_Kitchenfire_mlo-s-mobo-c",
-   "camera": "mlo-s-mobo-c",
+   "camera": "mlo-s",
    "date": "20240701",
    "n_frames": 80,
    "offset_min": -2400,
@@ -4686,7 +4686,7 @@
   },
   {
    "sequence": "20240701_Kitchenfire_pi-e-mobo-c",
-   "camera": "pi-e-mobo-c",
+   "camera": "pi-e",
    "date": "20240701",
    "n_frames": 80,
    "offset_min": -2400,
@@ -4698,7 +4698,7 @@
   },
   {
    "sequence": "20240701_Kitchenfire_ws-w-mobo-c",
-   "camera": "ws-w-mobo-c",
+   "camera": "ws-w",
    "date": "20240701",
    "n_frames": 81,
    "offset_min": -2400,
@@ -4710,7 +4710,7 @@
   },
   {
    "sequence": "20240701_McCainfire_ws-e-mobo-c",
-   "camera": "ws-e-mobo-c",
+   "camera": "ws-e",
    "date": "20240701",
    "n_frames": 80,
    "offset_min": -2341,
@@ -4722,7 +4722,7 @@
   },
   {
    "sequence": "20240706_StewartFire_rm-e-mobo-c",
-   "camera": "rm-e-mobo-c",
+   "camera": "rm-e",
    "date": "20240706",
    "n_frames": 81,
    "offset_min": -2400,
@@ -4734,7 +4734,7 @@
   },
   {
    "sequence": "20240708_VistaFire_wilson-e-mobo-c",
-   "camera": "wilson-e-mobo-c",
+   "camera": "wilson-e",
    "date": "20240708",
    "n_frames": 80,
    "offset_min": -2400,
@@ -4746,7 +4746,7 @@
   },
   {
    "sequence": "20240718_EggStructureFire_bm-s-mobo-c",
-   "camera": "bm-s-mobo-c",
+   "camera": "bm-s",
    "date": "20240718",
    "n_frames": 80,
    "offset_min": -2398,
@@ -4758,7 +4758,7 @@
   },
   {
    "sequence": "20240719_ForkFire_wilson-e-mobo-c",
-   "camera": "wilson-e-mobo-c",
+   "camera": "wilson-e",
    "date": "20240719",
    "n_frames": 80,
    "offset_min": -2341,
@@ -4770,7 +4770,7 @@
   },
   {
    "sequence": "20240721_EagleFire_stgo-n-mobo-c",
-   "camera": "stgo-n-mobo-c",
+   "camera": "stgo-n",
    "date": "20240721",
    "n_frames": 80,
    "offset_min": -2368,
@@ -4782,7 +4782,7 @@
   },
   {
    "sequence": "20240724_GroveFire_hp-e-mobo-c",
-   "camera": "hp-e-mobo-c",
+   "camera": "hp-e",
    "date": "20240724",
    "n_frames": 80,
    "offset_min": -2370,
@@ -4794,7 +4794,7 @@
   },
   {
    "sequence": "20240724_GroveFire_tp-w-mobo-c",
-   "camera": "tp-w-mobo-c",
+   "camera": "tp-w",
    "date": "20240724",
    "n_frames": 80,
    "offset_min": -2377,
@@ -4806,7 +4806,7 @@
   },
   {
    "sequence": "20240727_Fire_bh-s-mobo-c",
-   "camera": "bh-s-mobo-c",
+   "camera": "bh-s",
    "date": "20240727",
    "n_frames": 81,
    "offset_min": -2400,
@@ -4818,7 +4818,7 @@
   },
   {
    "sequence": "20240728_Border65Fire_lp-s-mobo-c",
-   "camera": "lp-s-mobo-c",
+   "camera": "lp-s",
    "date": "20240728",
    "n_frames": 81,
    "offset_min": -2400,
@@ -4830,7 +4830,7 @@
   },
   {
    "sequence": "20240728_Border65Fire_om-e-mobo-c",
-   "camera": "om-e-mobo-c",
+   "camera": "om-e",
    "date": "20240728",
    "n_frames": 81,
    "offset_min": -2400,
@@ -4842,7 +4842,7 @@
   },
   {
    "sequence": "20240728_Border65Fire_pi-s-mobo-c",
-   "camera": "pi-s-mobo-c",
+   "camera": "pi-s",
    "date": "20240728",
    "n_frames": 81,
    "offset_min": -2400,
@@ -4854,7 +4854,7 @@
   },
   {
    "sequence": "20240729_NixonFire_hp-n-mobo-c",
-   "camera": "hp-n-mobo-c",
+   "camera": "hp-n",
    "date": "20240729",
    "n_frames": 80,
    "offset_min": -2340,
@@ -4866,7 +4866,7 @@
   },
   {
    "sequence": "20240802_WarnersFire_sojr-s-mobo-c",
-   "camera": "sojr-s-mobo-c",
+   "camera": "sojr-s",
    "date": "20240802",
    "n_frames": 81,
    "offset_min": -2400,
@@ -4878,7 +4878,7 @@
   },
   {
    "sequence": "20240803_RangeFire_rm-w-mobo-c",
-   "camera": "rm-w-mobo-c",
+   "camera": "rm-w",
    "date": "20240803",
    "n_frames": 81,
    "offset_min": -2400,
@@ -4890,7 +4890,7 @@
   },
   {
    "sequence": "20240806_Border68FireMayBeHardToFind_om-w-mobo-c",
-   "camera": "om-w-mobo-c",
+   "camera": "om-w",
    "date": "20240806",
    "n_frames": 81,
    "offset_min": -2399,
@@ -4902,7 +4902,7 @@
   },
   {
    "sequence": "20240806_Border68FireMayBeHardToFind_om-w-mobo-m",
-   "camera": "om-w-mobo-m",
+   "camera": "om-w",
    "date": "20240806",
    "n_frames": 80,
    "offset_min": -2399,
@@ -4914,7 +4914,7 @@
   },
   {
    "sequence": "20240812_AnitaFire_sm-n-mobo-c",
-   "camera": "sm-n-mobo-c",
+   "camera": "sm-n",
    "date": "20240812",
    "n_frames": 81,
    "offset_min": -2400,
@@ -4926,7 +4926,7 @@
   },
   {
    "sequence": "20240813_PapaFire_rm-w-mobo-c",
-   "camera": "rm-w-mobo-c",
+   "camera": "rm-w",
    "date": "20240813",
    "n_frames": 81,
    "offset_min": -2400,
@@ -4938,7 +4938,7 @@
   },
   {
    "sequence": "20240823_ProctorFire_sm-s-mobo-c",
-   "camera": "sm-s-mobo-c",
+   "camera": "sm-s",
    "date": "20240823",
    "n_frames": 81,
    "offset_min": -2399,
@@ -4950,7 +4950,7 @@
   },
   {
    "sequence": "20240825_TenajaFire_buff-n-mobo-c",
-   "camera": "buff-n-mobo-c",
+   "camera": "buff-n",
    "date": "20240825",
    "n_frames": 80,
    "offset_min": -2341,
@@ -4962,7 +4962,7 @@
   },
   {
    "sequence": "20240828_KeysFire_bh-w-mobo-c",
-   "camera": "bh-w-mobo-c",
+   "camera": "bh-w",
    "date": "20240828",
    "n_frames": 81,
    "offset_min": -2400,
@@ -4974,7 +4974,7 @@
   },
   {
    "sequence": "20240902_GabrielFire_wilson-e-mobo-c",
-   "camera": "wilson-e-mobo-c",
+   "camera": "wilson-e",
    "date": "20240902",
    "n_frames": 80,
    "offset_min": -2340,
@@ -4986,7 +4986,7 @@
   },
   {
    "sequence": "20240903_NavajoFire_cp-n-mobo-c",
-   "camera": "cp-n-mobo-c",
+   "camera": "cp-n",
    "date": "20240903",
    "n_frames": 80,
    "offset_min": -2341,
@@ -4998,7 +4998,7 @@
   },
   {
    "sequence": "20240905_ValleyFire_cp-s-mobo-c",
-   "camera": "cp-s-mobo-c",
+   "camera": "cp-s",
    "date": "20240905",
    "n_frames": 81,
    "offset_min": -2400,
@@ -5010,7 +5010,7 @@
   },
   {
    "sequence": "20240907_ChurchFire_ws-w-mobo-c",
-   "camera": "ws-w-mobo-c",
+   "camera": "ws-w",
    "date": "20240907",
    "n_frames": 80,
    "offset_min": -2339,
@@ -5022,7 +5022,7 @@
   },
   {
    "sequence": "20240907_FIRE_ws-s-mobo-c",
-   "camera": "ws-s-mobo-c",
+   "camera": "ws-s",
    "date": "20240907",
    "n_frames": 80,
    "offset_min": -2399,
@@ -5034,7 +5034,7 @@
   },
   {
    "sequence": "20240908_BridgeFire_wilson-e-mobo-c",
-   "camera": "wilson-e-mobo-c",
+   "camera": "wilson-e",
    "date": "20240908",
    "n_frames": 80,
    "offset_min": -2341,
@@ -5046,7 +5046,7 @@
   },
   {
    "sequence": "20240908_RiceFire_rm-e-mobo-c",
-   "camera": "rm-e-mobo-c",
+   "camera": "rm-e",
    "date": "20240908",
    "n_frames": 81,
    "offset_min": -2399,
@@ -5058,7 +5058,7 @@
   },
   {
    "sequence": "20240909_BridgeFire_marconi-n-mobo-c",
-   "camera": "marconi-n-mobo-c",
+   "camera": "marconi-n",
    "date": "20240909",
    "n_frames": 81,
    "offset_min": -2400,
@@ -5070,7 +5070,7 @@
   },
   {
    "sequence": "20240909_BridgeFire_starr-n-mobo-c",
-   "camera": "starr-n-mobo-c",
+   "camera": "starr-n",
    "date": "20240909",
    "n_frames": 80,
    "offset_min": -2399,
@@ -5082,7 +5082,7 @@
   },
   {
    "sequence": "20240909_BridgeFire_stgo-e-mobo-c",
-   "camera": "stgo-e-mobo-c",
+   "camera": "stgo-e",
    "date": "20240909",
    "n_frames": 80,
    "offset_min": -2399,
@@ -5094,7 +5094,7 @@
   },
   {
    "sequence": "20240924_OtayLakesFire_om-w-mobo-c",
-   "camera": "om-w-mobo-c",
+   "camera": "om-w",
    "date": "20240924",
    "n_frames": 80,
    "offset_min": -2399,
@@ -5106,7 +5106,7 @@
   },
   {
    "sequence": "20240927_86Fire_tp-e-mobo-c",
-   "camera": "tp-e-mobo-c",
+   "camera": "tp-e",
    "date": "20240927",
    "n_frames": 79,
    "offset_min": -2346,
@@ -5118,7 +5118,7 @@
   },
   {
    "sequence": "20241006_SaddlebackFire_stgo-w-mobo-c",
-   "camera": "stgo-w-mobo-c",
+   "camera": "stgo-w",
    "date": "20241006",
    "n_frames": 80,
    "offset_min": -2399,
@@ -5130,7 +5130,7 @@
   },
   {
    "sequence": "20241007_Posta3Fire_pi-e-mobo-c",
-   "camera": "pi-e-mobo-c",
+   "camera": "pi-e",
    "date": "20241007",
    "n_frames": 81,
    "offset_min": -2400,
@@ -5142,7 +5142,7 @@
   },
   {
    "sequence": "20241007_Posta3Fire_ws-n-mobo-c",
-   "camera": "ws-n-mobo-c",
+   "camera": "ws-n",
    "date": "20241007",
    "n_frames": 81,
    "offset_min": -2400,
@@ -5154,7 +5154,7 @@
   },
   {
    "sequence": "20241007_Posta3Fire_ws-w-mobo-c",
-   "camera": "ws-w-mobo-c",
+   "camera": "ws-w",
    "date": "20241007",
    "n_frames": 81,
    "offset_min": -2399,
@@ -5166,7 +5166,7 @@
   },
   {
    "sequence": "20241009_BahrmanFire_hp-n-mobo-c",
-   "camera": "hp-n-mobo-c",
+   "camera": "hp-n",
    "date": "20241009",
    "n_frames": 80,
    "offset_min": -2346,
@@ -5178,7 +5178,7 @@
   },
   {
    "sequence": "20241021_PalomarRidge_hp-s-mobo-c",
-   "camera": "hp-s-mobo-c",
+   "camera": "hp-s",
    "date": "20241021",
    "n_frames": 80,
    "offset_min": -2341,
@@ -5190,7 +5190,7 @@
   },
   {
    "sequence": "20241031_MontezumaFire_sm-w-mobo-c",
-   "camera": "sm-w-mobo-c",
+   "camera": "sm-w",
    "date": "20241031",
    "n_frames": 80,
    "offset_min": -2399,
@@ -5202,7 +5202,7 @@
   },
   {
    "sequence": "20241031_QuarryFire_sm-w-mobo-c",
-   "camera": "sm-w-mobo-c",
+   "camera": "sm-w",
    "date": "20241031",
    "n_frames": 81,
    "offset_min": -2400,
@@ -5214,7 +5214,7 @@
   },
   {
    "sequence": "20241108_GardenFire_rm-s-mobo-c",
-   "camera": "rm-s-mobo-c",
+   "camera": "rm-s",
    "date": "20241108",
    "n_frames": 81,
    "offset_min": -2400,
@@ -5226,7 +5226,7 @@
   },
   {
    "sequence": "20241108_Pasqual4Fire_wc-n-mobo-c",
-   "camera": "wc-n-mobo-c",
+   "camera": "wc-n",
    "date": "20241108",
    "n_frames": 81,
    "offset_min": -2400,
@@ -5238,7 +5238,7 @@
   },
   {
    "sequence": "20241108_ResortFire_bm-n-mobo-c",
-   "camera": "bm-n-mobo-c",
+   "camera": "bm-n",
    "date": "20241108",
    "n_frames": 81,
    "offset_min": -2399,
@@ -5250,7 +5250,7 @@
   },
   {
    "sequence": "20241108_ResortFire_hp-e-mobo-c",
-   "camera": "hp-e-mobo-c",
+   "camera": "hp-e",
    "date": "20241108",
    "n_frames": 43,
    "offset_min": -1929,
@@ -5262,7 +5262,7 @@
   },
   {
    "sequence": "20241108_ResortFire_mg-n-mobo-c",
-   "camera": "mg-n-mobo-c",
+   "camera": "mg-n",
    "date": "20241108",
    "n_frames": 81,
    "offset_min": -2400,
@@ -5274,7 +5274,7 @@
   },
   {
    "sequence": "20241108_ResortFire_rm-s-mobo-c",
-   "camera": "rm-s-mobo-c",
+   "camera": "rm-s",
    "date": "20241108",
    "n_frames": 81,
    "offset_min": -2400,
@@ -5286,7 +5286,7 @@
   },
   {
    "sequence": "20241113_Fire_dwpgm-s-mobo-c",
-   "camera": "dwpgm-s-mobo-c",
+   "camera": "dwpgm-s",
    "date": "20241113",
    "n_frames": 81,
    "offset_min": -2400,
@@ -5298,7 +5298,7 @@
   },
   {
    "sequence": "20241113_Fire_dwpgm-w-mobo-c",
-   "camera": "dwpgm-w-mobo-c",
+   "camera": "dwpgm-w",
    "date": "20241113",
    "n_frames": 80,
    "offset_min": -2399,
@@ -5310,7 +5310,7 @@
   },
   {
    "sequence": "20241202_mulch_fire_rm-e-mobo-c",
-   "camera": "fire_rm-e-mobo-c",
+   "camera": "rm-e",
    "date": "20241202",
    "n_frames": 80,
    "offset_min": -2341,
@@ -5322,7 +5322,7 @@
   },
   {
    "sequence": "20241209_FranklinFire_69bravo-w-mobo-c",
-   "camera": "69bravo-w-mobo-c",
+   "camera": "69bravo-w",
    "date": "20241209",
    "n_frames": 78,
    "offset_min": -2400,
@@ -5334,7 +5334,7 @@
   },
   {
    "sequence": "20241216_PrescribedFireNearWitchCreek_bm-s-mobo-c",
-   "camera": "bm-s-mobo-c",
+   "camera": "bm-s",
    "date": "20241216",
    "n_frames": 158,
    "offset_min": -2399,
@@ -5346,7 +5346,7 @@
   },
   {
    "sequence": "20250101_Border1Fire_om-e-mobo-c",
-   "camera": "om-e-mobo-c",
+   "camera": "om-e",
    "date": "20250101",
    "n_frames": 80,
    "offset_min": -2340,
@@ -5358,7 +5358,7 @@
   },
   {
    "sequence": "20250101_Fire_69bravo-e-mobo-c",
-   "camera": "69bravo-e-mobo-c",
+   "camera": "69bravo-e",
    "date": "20250101",
    "n_frames": 80,
    "offset_min": -2341,
@@ -5370,7 +5370,7 @@
   },
   {
    "sequence": "20250101_Fire_dwpgm-s-mobo-c",
-   "camera": "dwpgm-s-mobo-c",
+   "camera": "dwpgm-s",
    "date": "20250101",
    "n_frames": 80,
    "offset_min": -2341,
@@ -5382,7 +5382,7 @@
   },
   {
    "sequence": "20250107_EatonFire_wilson-s-mobo-c",
-   "camera": "wilson-s-mobo-c",
+   "camera": "wilson-s",
    "date": "20250107",
    "n_frames": 80,
    "offset_min": -2343,
@@ -5394,7 +5394,7 @@
   },
   {
    "sequence": "20250107_PalisadesFire_69bravo-e-mobo-c",
-   "camera": "69bravo-e-mobo-c",
+   "camera": "69bravo-e",
    "date": "20250107",
    "n_frames": 80,
    "offset_min": -2399,
@@ -5406,7 +5406,7 @@
   },
   {
    "sequence": "20250107_PalisadesFire_dwpgm-s-mobo-c",
-   "camera": "dwpgm-s-mobo-c",
+   "camera": "dwpgm-s",
    "date": "20250107",
    "n_frames": 81,
    "offset_min": -2399,
@@ -5418,7 +5418,7 @@
   },
   {
    "sequence": "20250120_TedWilliamsFire_wc-w-mobo-m",
-   "camera": "wc-w-mobo-m",
+   "camera": "wc-w",
    "date": "20250120",
    "n_frames": 80,
    "offset_min": -2341,
@@ -5430,7 +5430,7 @@
   },
   {
    "sequence": "20250121_LiliacFire_rm-s-mobo-c",
-   "camera": "rm-s-mobo-c",
+   "camera": "rm-s",
    "date": "20250121",
    "n_frames": 81,
    "offset_min": -2400,
@@ -5442,7 +5442,7 @@
   },
   {
    "sequence": "20250121_PalaFire_rm-s-mobo-c",
-   "camera": "rm-s-mobo-c",
+   "camera": "rm-s",
    "date": "20250121",
    "n_frames": 81,
    "offset_min": -2400,
@@ -5454,7 +5454,7 @@
   },
   {
    "sequence": "20250122_BernardoFire_ch-s-mobo-c",
-   "camera": "ch-s-mobo-c",
+   "camera": "ch-s",
    "date": "20250122",
    "n_frames": 81,
    "offset_min": -2400,
@@ -5466,7 +5466,7 @@
   },
   {
    "sequence": "20250123_Border2Fire_om-w-mobo-c",
-   "camera": "om-w-mobo-c",
+   "camera": "om-w",
    "date": "20250123",
    "n_frames": 80,
    "offset_min": -2400,
@@ -5478,7 +5478,7 @@
   },
   {
    "sequence": "20250123_Border2Fire_om-w-mobo-m",
-   "camera": "om-w-mobo-m",
+   "camera": "om-w",
    "date": "20250123",
    "n_frames": 80,
    "offset_min": -2341,
@@ -5490,7 +5490,7 @@
   },
   {
    "sequence": "20250123_GilmanFire_tdlln-s-mobo-c",
-   "camera": "tdlln-s-mobo-c",
+   "camera": "tdlln-s",
    "date": "20250123",
    "n_frames": 80,
    "offset_min": -2398,
@@ -5502,7 +5502,7 @@
   },
   {
    "sequence": "20250226_PennyFire_ml-w-mobo-c",
-   "camera": "ml-w-mobo-c",
+   "camera": "ml-w",
    "date": "20250226",
    "n_frames": 81,
    "offset_min": -2399,
@@ -5514,7 +5514,7 @@
   },
   {
    "sequence": "20250429_TrailFire_rm-w-mobo-c",
-   "camera": "rm-w-mobo-c",
+   "camera": "rm-w",
    "date": "20250429",
    "n_frames": 81,
    "offset_min": -2400,
@@ -5526,7 +5526,7 @@
   },
   {
    "sequence": "20250501_FelipeFire_ml-n-mobo-c",
-   "camera": "ml-n-mobo-c",
+   "camera": "ml-n",
    "date": "20250501",
    "n_frames": 81,
    "offset_min": -2400,
@@ -5538,7 +5538,7 @@
   },
   {
    "sequence": "20250514_PrescribedFire_hp-e-mobo-c",
-   "camera": "hp-e-mobo-c",
+   "camera": "hp-e",
    "date": "20250514",
    "n_frames": 80,
    "offset_min": -2345,
@@ -5550,7 +5550,7 @@
   },
   {
    "sequence": "20250516_AcademyFire_wc-n-mobo-c",
-   "camera": "wc-n-mobo-c",
+   "camera": "wc-n",
    "date": "20250516",
    "n_frames": 81,
    "offset_min": -2400,
@@ -5562,7 +5562,7 @@
   },
   {
    "sequence": "20250520_CrossingFire_hp-n-mobo-c",
-   "camera": "hp-n-mobo-c",
+   "camera": "hp-n",
    "date": "20250520",
    "n_frames": 80,
    "offset_min": -2341,
@@ -5574,7 +5574,7 @@
   },
   {
    "sequence": "20250530_HendersonFire_bh-w-mobo-c",
-   "camera": "bh-w-mobo-c",
+   "camera": "bh-w",
    "date": "20250530",
    "n_frames": 81,
    "offset_min": -2400,
@@ -5586,7 +5586,7 @@
   },
   {
    "sequence": "20250610_CahuillaFire_hp-n-mobo-c",
-   "camera": "hp-n-mobo-c",
+   "camera": "hp-n",
    "date": "20250610",
    "n_frames": 80,
    "offset_min": -2341,
@@ -5598,7 +5598,7 @@
   },
   {
    "sequence": "20250612_HighwayFire_hp-e-mobo-c",
-   "camera": "hp-e-mobo-c",
+   "camera": "hp-e",
    "date": "20250612",
    "n_frames": 80,
    "offset_min": -2342,
@@ -5610,7 +5610,7 @@
   },
   {
    "sequence": "20250616_MissionFire_rm-s-mobo-c",
-   "camera": "rm-s-mobo-c",
+   "camera": "rm-s",
    "date": "20250616",
    "n_frames": 81,
    "offset_min": -2400,
@@ -5622,7 +5622,7 @@
   },
   {
    "sequence": "20250617_MonteFire_cp-w-mobo-c",
-   "camera": "cp-w-mobo-c",
+   "camera": "cp-w",
    "date": "20250617",
    "n_frames": 80,
    "offset_min": -2345,
@@ -5634,7 +5634,7 @@
   },
   {
    "sequence": "20250709_SteeleFire_lp-w-mobo-c",
-   "camera": "lp-w-mobo-c",
+   "camera": "lp-w",
    "date": "20250709",
    "n_frames": 80,
    "offset_min": -2399,
@@ -5646,7 +5646,7 @@
   },
   {
    "sequence": "20250709_SteeleFire_om-n-mobo-c",
-   "camera": "om-n-mobo-c",
+   "camera": "om-n",
    "date": "20250709",
    "n_frames": 80,
    "offset_min": -2400,
@@ -5658,7 +5658,7 @@
   },
   {
    "sequence": "20250709_SteeleFire_sm-n-mobo-c",
-   "camera": "sm-n-mobo-c",
+   "camera": "sm-n",
    "date": "20250709",
    "n_frames": 81,
    "offset_min": -2400,
@@ -5670,7 +5670,7 @@
   },
   {
    "sequence": "20250710_SpringsFire_lp-n-mobo-c",
-   "camera": "lp-n-mobo-c",
+   "camera": "lp-n",
    "date": "20250710",
    "n_frames": 80,
    "offset_min": -2341,
@@ -5682,7 +5682,7 @@
   },
   {
    "sequence": "20250716_DaleBradfordFire_hp-n-mobo-c",
-   "camera": "hp-n-mobo-c",
+   "camera": "hp-n",
    "date": "20250716",
    "n_frames": 80,
    "offset_min": -2346,
@@ -5694,7 +5694,7 @@
   },
   {
    "sequence": "20250724_PostaFire_mlo-s-mobo-c",
-   "camera": "mlo-s-mobo-c",
+   "camera": "mlo-s",
    "date": "20250724",
    "n_frames": 81,
    "offset_min": -2400,
@@ -5706,7 +5706,7 @@
   },
   {
    "sequence": "20250724_PostaFire_ws-w-mobo-c",
-   "camera": "ws-w-mobo-c",
+   "camera": "ws-w",
    "date": "20250724",
    "n_frames": 80,
    "offset_min": -2400,
@@ -5718,7 +5718,7 @@
   },
   {
    "sequence": "20250801_BernardoFire_bl-n-mobo-c",
-   "camera": "bl-n-mobo-c",
+   "camera": "bl-n",
    "date": "20250801",
    "n_frames": 81,
    "offset_min": -2400,
@@ -5730,7 +5730,7 @@
   },
   {
    "sequence": "20250804_CoolFire_bi-w-mobo-c",
-   "camera": "bi-w-mobo-c",
+   "camera": "bi-w",
    "date": "20250804",
    "n_frames": 41,
    "offset_min": 1,
@@ -5742,7 +5742,7 @@
   },
   {
    "sequence": "20250823_Clubfire_starr-n-mobo-c",
-   "camera": "starr-n-mobo-c",
+   "camera": "starr-n",
    "date": "20250823",
    "n_frames": 162,
    "offset_min": -2400,
@@ -5754,7 +5754,7 @@
   },
   {
    "sequence": "20250823_Clubfire_starr-n-mobo-m",
-   "camera": "starr-n-mobo-m",
+   "camera": "starr-n",
    "date": "20250823",
    "n_frames": 160,
    "offset_min": -2400,
@@ -5766,7 +5766,7 @@
   },
   {
    "sequence": "20250823_Clubfire_stgo-s-mobo-c",
-   "camera": "stgo-s-mobo-c",
+   "camera": "stgo-s",
    "date": "20250823",
    "n_frames": 68,
    "offset_min": -2277,
@@ -5778,7 +5778,7 @@
   },
   {
    "sequence": "20250823_Clubfire_stgo-s-mobo-m",
-   "camera": "stgo-s-mobo-m",
+   "camera": "stgo-s",
    "date": "20250823",
    "n_frames": 69,
    "offset_min": -2277,
@@ -5790,7 +5790,7 @@
   },
   {
    "sequence": "20250823_VailFire_hp-w-mobo-c",
-   "camera": "hp-w-mobo-c",
+   "camera": "hp-w",
    "date": "20250823",
    "n_frames": 80,
    "offset_min": -2342,
@@ -5802,7 +5802,7 @@
   },
   {
    "sequence": "20250905_LodgeFire_sm-n-mobo-c",
-   "camera": "sm-n-mobo-c",
+   "camera": "sm-n",
    "date": "20250905",
    "n_frames": 80,
    "offset_min": -2400,
@@ -5814,7 +5814,7 @@
   },
   {
    "sequence": "20250908_CochesFire_sm-n-mobo-c",
-   "camera": "sm-n-mobo-c",
+   "camera": "sm-n",
    "date": "20250908",
    "n_frames": 81,
    "offset_min": -2400,
@@ -5826,7 +5826,7 @@
   },
   {
    "sequence": "20250914_HenshawFire_mg-n-mobo-c",
-   "camera": "mg-n-mobo-c",
+   "camera": "mg-n",
    "date": "20250914",
    "n_frames": 81,
    "offset_min": -2400,
@@ -5838,7 +5838,7 @@
   },
   {
    "sequence": "20251009_RanchoFire_bm-s-mobo-c",
-   "camera": "bm-s-mobo-c",
+   "camera": "bm-s",
    "date": "20251009",
    "n_frames": 80,
    "offset_min": -2399,
@@ -5850,7 +5850,7 @@
   },
   {
    "sequence": "20251019_RanchFire_wc-w-mobo-m",
-   "camera": "wc-w-mobo-m",
+   "camera": "wc-w",
    "date": "20251019",
    "n_frames": 80,
    "offset_min": -2340,
@@ -5862,7 +5862,7 @@
   },
   {
    "sequence": "20251102_ScissorsFire_mp-n-mobo-c",
-   "camera": "mp-n-mobo-c",
+   "camera": "mp-n",
    "date": "20251102",
    "n_frames": 80,
    "offset_min": -2342,
@@ -5874,7 +5874,7 @@
   },
   {
    "sequence": "20251102_ScissorsFire_mp-n-mobo-m",
-   "camera": "mp-n-mobo-m",
+   "camera": "mp-n",
    "date": "20251102",
    "n_frames": 80,
    "offset_min": -2342,
@@ -5886,7 +5886,7 @@
   },
   {
    "sequence": "20251102_ScissorsFire_tp-s-mobo-c",
-   "camera": "tp-s-mobo-c",
+   "camera": "tp-s",
    "date": "20251102",
    "n_frames": 77,
    "offset_min": -2345,
@@ -5898,7 +5898,7 @@
   },
   {
    "sequence": "20251102_ScissorsFire_tp-s-mobo-m",
-   "camera": "tp-s-mobo-m",
+   "camera": "tp-s",
    "date": "20251102",
    "n_frames": 73,
    "offset_min": -2344,
@@ -5910,7 +5910,7 @@
   },
   {
    "sequence": "20251102_ScissorsFire_vo-e-mobo-c",
-   "camera": "vo-e-mobo-c",
+   "camera": "vo-e",
    "date": "20251102",
    "n_frames": 79,
    "offset_min": -2341,
@@ -5922,7 +5922,7 @@
   },
   {
    "sequence": "20251102_ScissorsFire_vo-e-mobo-m",
-   "camera": "vo-e-mobo-m",
+   "camera": "vo-e",
    "date": "20251102",
    "n_frames": 80,
    "offset_min": -2400,
@@ -5934,7 +5934,7 @@
   },
   {
    "sequence": "20260128_Fire_wilson-s-mobo-c",
-   "camera": "wilson-s-mobo-c",
+   "camera": "wilson-s",
    "date": "20260128",
    "n_frames": 80,
    "offset_min": -2341,
@@ -5946,7 +5946,7 @@
   },
   {
    "sequence": "20260319_CrosleyFire_hp-w-mobo-c",
-   "camera": "hp-w-mobo-c",
+   "camera": "hp-w",
    "date": "20260319",
    "n_frames": 80,
    "offset_min": -2344,
@@ -5958,7 +5958,7 @@
   },
   {
    "sequence": "20260319_CrosleyFire_mpo-w-mobo-c",
-   "camera": "mpo-w-mobo-c",
+   "camera": "mpo-w",
    "date": "20260319",
    "n_frames": 80,
    "offset_min": -2399,
@@ -5970,7 +5970,7 @@
   },
   {
    "sequence": "20260408_RainbowFir_rm-e-mobo-c",
-   "camera": "rm-e-mobo-c",
+   "camera": "rm-e",
    "date": "20260408",
    "n_frames": 80,
    "offset_min": -2340,
@@ -5982,7 +5982,7 @@
   },
   {
    "sequence": "20260428_LiveOakFire_rm-s-mobo-c",
-   "camera": "rm-s-mobo-c",
+   "camera": "rm-s",
    "date": "20260428",
    "n_frames": 80,
    "offset_min": -2341,
@@ -5994,7 +5994,7 @@
   },
   {
    "sequence": "20260502_MissionFire_rm-e-mobo-c",
-   "camera": "rm-e-mobo-c",
+   "camera": "rm-e",
    "date": "20260502",
    "n_frames": 81,
    "offset_min": -2400,
@@ -6006,7 +6006,7 @@
   },
   {
    "sequence": "20260502_MissionFire_rm-s-mobo-c",
-   "camera": "rm-s-mobo-c",
+   "camera": "rm-s",
    "date": "20260502",
    "n_frames": 80,
    "offset_min": -2398,
@@ -6018,7 +6018,7 @@
   },
   {
    "sequence": "20260519_TusilFire_mlo-s-mobo-c",
-   "camera": "mlo-s-mobo-c",
+   "camera": "mlo-s",
    "date": "20260519",
    "n_frames": 81,
    "offset_min": -2400,
@@ -6030,7 +6030,7 @@
   },
   {
    "sequence": "20260618_MissionFire_rm-s-mobo-c",
-   "camera": "rm-s-mobo-c",
+   "camera": "rm-s",
    "date": "20260618",
    "n_frames": 80,
    "offset_min": -2399,
@@ -6042,7 +6042,7 @@
   },
   {
    "sequence": "20260622_BernardoFire_wc-w-mobo-c",
-   "camera": "wc-w-mobo-c",
+   "camera": "wc-w",
    "date": "20260622",
    "n_frames": 80,
    "offset_min": -2341,
@@ -6054,7 +6054,7 @@
   },
   {
    "sequence": "20260629_JunctionFire_bm-e-mobo-c",
-   "camera": "bm-e-mobo-c",
+   "camera": "bm-e",
    "date": "20260629",
    "n_frames": 81,
    "offset_min": -2400,
@@ -6066,7 +6066,7 @@
   },
   {
    "sequence": "20260629_JunctionFire_hp-e-mobo-c",
-   "camera": "hp-e-mobo-c",
+   "camera": "hp-e",
    "date": "20260629",
    "n_frames": 77,
    "offset_min": -2343,
@@ -6078,7 +6078,7 @@
   },
   {
    "sequence": "20260629_JunctionFire_hp-s-mobo-c",
-   "camera": "hp-s-mobo-c",
+   "camera": "hp-s",
    "date": "20260629",
    "n_frames": 77,
    "offset_min": -2341,
@@ -6090,7 +6090,7 @@
   },
   {
    "sequence": "20260629_JunctionFire_mg-e-mobo-c",
-   "camera": "mg-e-mobo-c",
+   "camera": "mg-e",
    "date": "20260629",
    "n_frames": 80,
    "offset_min": -2382,
@@ -6102,7 +6102,7 @@
   },
   {
    "sequence": "20260629_JunctionFire_vo-n-mobo-c",
-   "camera": "vo-n-mobo-c",
+   "camera": "vo-n",
    "date": "20260629",
    "n_frames": 81,
    "offset_min": -2400,
@@ -6114,7 +6114,7 @@
   },
   {
    "sequence": "20260629_JunctionFire_vo-w-mobo-c",
-   "camera": "vo-w-mobo-c",
+   "camera": "vo-w",
    "date": "20260629",
    "n_frames": 80,
    "offset_min": -2399,
@@ -6126,7 +6126,7 @@
   },
   {
    "sequence": "20260715_ThornFire_ws-n-mobo-c",
-   "camera": "ws-n-mobo-c",
+   "camera": "ws-n",
    "date": "20260715",
    "n_frames": 81,
    "offset_min": -2400,
@@ -6138,7 +6138,7 @@
   },
   {
    "sequence": "20260722_CreelmanFire_bm-s-mobo-c",
-   "camera": "bm-s-mobo-c",
+   "camera": "bm-s",
    "date": "20260722",
    "n_frames": 81,
    "offset_min": -2400,
@@ -6150,7 +6150,7 @@
   },
   {
    "sequence": "20260722_CreelmanFire_cp-w-mobo-c",
-   "camera": "cp-w-mobo-c",
+   "camera": "cp-w",
    "date": "20260722",
    "n_frames": 80,
    "offset_min": -2400,
@@ -6162,7 +6162,7 @@
   },
   {
    "sequence": "20260722_CreelmanFire_mg-s-mobo-c",
-   "camera": "mg-s-mobo-c",
+   "camera": "mg-s",
    "date": "20260722",
    "n_frames": 81,
    "offset_min": -2400,
@@ -6174,7 +6174,7 @@
   },
   {
    "sequence": "20260722_RainbowFire_bh-w-mobo-c",
-   "camera": "bh-w-mobo-c",
+   "camera": "bh-w",
    "date": "20260722",
    "n_frames": 80,
    "offset_min": -2339,
@@ -6186,7 +6186,7 @@
   },
   {
    "sequence": "20260722_RainbowFire_rm-e-mobo-c",
-   "camera": "rm-e-mobo-c",
+   "camera": "rm-e",
    "date": "20260722",
    "n_frames": 80,
    "offset_min": -2399,
@@ -6198,7 +6198,7 @@
   },
   {
    "sequence": "20260807_BeaverFire_lp-w-mobo-c",
-   "camera": "lp-w-mobo-c",
+   "camera": "lp-w",
    "date": "20260807",
    "n_frames": 80,
    "offset_min": -2341,
@@ -6210,7 +6210,7 @@
   },
   {
    "sequence": "20260816_SorrentoFire_sdsc-e-mobo-c",
-   "camera": "sdsc-e-mobo-c",
+   "camera": "sdsc-e",
    "date": "20260816",
    "n_frames": 80,
    "offset_min": -2340,
@@ -6222,7 +6222,7 @@
   },
   {
    "sequence": "20260817_Church2Fire_mlo-s-mobo-c",
-   "camera": "mlo-s-mobo-c",
+   "camera": "mlo-s",
    "date": "20260817",
    "n_frames": 81,
    "offset_min": -2399,
@@ -6234,7 +6234,7 @@
   },
   {
    "sequence": "20260820_ChiaFire_hp-n-mobo-c",
-   "camera": "hp-n-mobo-c",
+   "camera": "hp-n",
    "date": "20260820",
    "n_frames": 80,
    "offset_min": -2344,
